@@ -336,6 +336,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "QuBI.QBrowse",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Qualibyte.Pixelformer",
     "name": "",
     "publisher": null,
@@ -459,6 +466,13 @@
     "name": "",
     "publisher": null,
     "description": "SJMC Launcher is a modern, cross-platform Minecraft launcher built on the Tauri framework, independently developed by members of the Shanghai Jiao Tong University Minecraft Club.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "SpriteOvO.AirPodsDesktop",
+    "name": "",
+    "publisher": null,
+    "description": "",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -4655,6 +4669,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "AgenticAIFoundation.gooseCLI.CUDA",
+    "name": "",
+    "publisher": null,
+    "description": "Goose 是一个开源、可扩展的通用 AI 智能体，在本地运行。它通过使用任何大语言模型执行安装、执行、编辑和测试来自动完成工程任务。\n该 CLI 支持 15 家以上的模型提供商，包括 Anthropic、OpenAI、Google、Ollama、OpenRouter、Azure 和 Bedrock，并可通过 70 多个 MCP（模型上下文协议）扩展进行扩展。Goose 可以作为面向 Zed、JetBrains IDE 等编辑器的智能体客户端协议（ACP）智能体，也支持将 ACP 智能体用作提供商。",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "AMSSoftware.BusinessCardMaker",
     "name": "",
     "publisher": null,
@@ -6965,6 +6986,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "ardanlabs.kronk",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "antaresrvish.bomexpo",
     "name": "",
     "publisher": null,
@@ -8555,6 +8583,13 @@
   },
   {
     "id": "Wakatime.CLIWakatime",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Wrench.Dashio",
     "name": "",
     "publisher": null,
     "description": "",
@@ -11110,6 +11145,13 @@
   },
   {
     "id": "BZFlag.BZFlag",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "bookoteka.bookoteka",
     "name": "",
     "publisher": null,
     "description": "",
@@ -13958,6 +14000,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "EvotecIT.OfficeIMO.Studio",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Ekahau.Capture",
     "name": "",
     "publisher": null,
@@ -14105,13 +14154,6 @@
     "icon": "/icons/intunify-default.png"
   },
   {
-    "id": "EPSON.iProjection",
-    "name": "",
-    "publisher": null,
-    "description": "",
-    "icon": "/icons/intunify-default.png"
-  },
-  {
     "id": "EPSON.Scan.PDFExtensions",
     "name": "",
     "publisher": null,
@@ -14239,6 +14281,13 @@
   },
   {
     "id": "echocat.watch",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "EdenBeavis.AutoMouseClicker",
     "name": "",
     "publisher": null,
     "description": "",
@@ -14687,6 +14736,13 @@
   },
   {
     "id": "Ethereum.grid",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "echoHello.Pidex",
     "name": "",
     "publisher": null,
     "description": "",
@@ -15450,6 +15506,13 @@
   },
   {
     "id": "K8stooling.Kubazulo",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "khanhtd36.lazygit-khanhtd36",
     "name": "",
     "publisher": null,
     "description": "",
@@ -21203,6 +21266,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "CathedralOS.Omega",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "CoreyButler.NVMforWindows",
     "name": "",
     "publisher": null,
@@ -22023,6 +22093,13 @@
   },
   {
     "id": "HomeDev.PatchCleanerPortable",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "HetoAndrade.DriverStatus",
     "name": "",
     "publisher": null,
     "description": "",
@@ -22905,6 +22982,13 @@
   },
   {
     "id": "iniBuilds.iniManager",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "idrispwala-web.golden-rules",
     "name": "",
     "publisher": null,
     "description": "",
@@ -25173,13 +25257,6 @@
   },
   {
     "id": "fasterinnerlooper.mdterm",
-    "name": "",
-    "publisher": null,
-    "description": "",
-    "icon": "/icons/intunify-default.png"
-  },
-  {
-    "id": "fulsomenko.kanban",
     "name": "",
     "publisher": null,
     "description": "",
@@ -28343,6 +28420,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Thebanri.LimoniVoice",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "tildearrow.Furnace",
     "name": "",
     "publisher": null,
@@ -29869,14 +29953,14 @@
     "icon": "/icons/intunify-default.png"
   },
   {
-    "id": "TandemHealth.Tandem.MSI",
+    "id": "TandemHealth.Tandem",
     "name": "",
     "publisher": null,
     "description": "",
     "icon": "/icons/intunify-default.png"
   },
   {
-    "id": "TandemHealth.Tandem",
+    "id": "TandemHealth.Tandem.MSI",
     "name": "",
     "publisher": null,
     "description": "",
@@ -30488,7 +30572,7 @@
     "id": "rhashsum.RustHashSum",
     "name": "",
     "publisher": null,
-    "description": "",
+    "description": "Rust Hash Sum 是一款高性能的跨平台桌面应用，用于计算和校验文件哈希值。后端使用 Rust 编写以获得最快速度，前端使用 React，并通过 Tauri 打包，兼顾小巧体积与原生性能。\n\n高性能哈希：Rust 后端经过性能优化，使用内存映射文件与最多 8 个并发工作线程，可快速处理大型文件与目录。\n多种算法：支持 MD5、SHA-1、SHA-256、SHA-384、SHA-512、SHA3-256、SHA3-512、BLAKE2b、BLAKE2s、BLAKE3（多线程）、CRC32、CRC64-ECMA 与 xxHash3 等多种哈希算法。\n高级目录扫描：递归扫描整个文件夹，提供实时进度与文件计数，并可在扫描过程中取消。\n结果展示：目录扫描结果以卡片形式呈现，每种算法都带有独立的复制按钮。\n拖放支持：将文件拖入窗口即可开始计算哈希。\n哈希校验：对输入进行严格校验，并与已知哈希值即时比对以验证文件完整性。\nGPG 真实性校验：提供专用页签，用于校验分离式 GPG 签名并验证指纹。\n导出报告：可将结果导出为 JSON 或可自定义的 CSV 文件，支持切换表头与排除空字段。\n窗口状态记忆：自动保存并在下次启动时恢复窗口大小与位置。\n浅色与深色主题：完整的响应式主题支持。",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -32642,6 +32726,13 @@
   },
   {
     "id": "xishang0128.Sparkle",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "XrmGhost.Cli",
     "name": "",
     "publisher": null,
     "description": "",
@@ -37079,6 +37170,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Microsoft.msstore-cli",
+    "name": "",
+    "publisher": null,
+    "description": "Microsoft Store CLI ڈویلپرز کو ایپلیکیشن پراجیکٹس ترتیب دینے اور Microsoft Store پر MSIX یا MSI/EXE پیکیج شائع کرنے میں مدد دیتا ہے۔ یہ کمانڈ لائن کے ذریعے Microsoft Store کی API تک رسائی فراہم کرتا ہے اور اشاعت کے خودکار طریقۂ کار کی معاونت کرتا ہے۔",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Microsoft.LingeringObjectLiquidator",
     "name": "",
     "publisher": null,
@@ -37727,6 +37825,13 @@
     "name": "",
     "publisher": null,
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Marchen-orz.Sshairy",
+    "name": "",
+    "publisher": null,
+    "description": "Sshairy 是一款面向 Windows、macOS 和 Linux 的轻量原生 SSH 客户端。终端、双栏 SFTP、端口转发与服务器监控共用一个原生窗口，支持标签、分栏与面板，不携带 Chromium、WebView 或任何浏览器内核。\n主机可以按分组、标签、置顶和搜索来管理，支持密码与密钥认证、跳板机和布局恢复。AI 也是 SSH 工作流的一部分：把任务交给 Airy，或把一句话变成命令，它会读取上下文、检查服务器并执行工作，同时提供主机密钥校验和由系统保管的凭据存储。",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -38942,6 +39047,13 @@
   },
   {
     "id": "mersenne.prime95",
+    "name": "",
+    "publisher": null,
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "markdown-office.mdoffice",
     "name": "",
     "publisher": null,
     "description": "",
@@ -41370,13 +41482,6 @@
     "icon": "/icons/intunify-default.png"
   },
   {
-    "id": "Nanosystems.Supremo",
-    "name": "",
-    "publisher": null,
-    "description": "",
-    "icon": "/icons/intunify-default.png"
-  },
-  {
     "id": "NiteoGmbH.ParetoSecurity",
     "name": "",
     "publisher": null,
@@ -41987,13 +42092,6 @@
   },
   {
     "id": "Neovide.Neovide",
-    "name": "",
-    "publisher": null,
-    "description": "",
-    "icon": "/icons/intunify-default.png"
-  },
-  {
-    "id": "Natthaphon-SNT.vibeKidbright",
     "name": "",
     "publisher": null,
     "description": "",
@@ -42753,6 +42851,13 @@
     "name": "3CXPhone for Windows",
     "publisher": "3CX Ltd.",
     "description": "您是否正在寻找一种通过个人电脑或笔记本电脑拨打和接听电话的方法？不用再找了！Windows 版 3CX 软电话是 3CX 开发的一款免费应用程序，独立于电话系统使用。一旦连接到您的网络电话提供商，它就可以通过互联网连接拨打和接听电话。",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "LeandroFerreira.3DNewEraAI",
+    "name": "3D New Era AI",
+    "publisher": "Leandro Ferreira",
+    "description": "3D New Era AI is a free home design app. Draw the floor plan, furnish the rooms and plan kitchens\nand wardrobes yourself, or ask Claude, ChatGPT or another AI to do it for you: every change shows\nup on your screen as it happens and is one Ctrl+Z away. See the result as a plan, a 3D view or a\nrealistic photo. Your projects stay on your computer; no account needed.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -44163,10 +44268,24 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "yubin1-0-4-6.AIRadar",
+    "name": "AI Radar",
+    "publisher": "yubin1-0-4-6",
+    "description": "AI Radar 把分散在十余个站点上的 AI 情报聚到一个桌面窗口，点一次刷新全部拉完，\n并按三类真正关心的维度分类：\n\n- 泄漏与匿名内测：未正式发布的权重出现在公开仓库，或社区/媒体出现明确说法，\n  每条带可信度分级（未发布权重 / 有说法未证实 / 有证据多源印证）\n- 免费可用：OpenRouter 上定价为 0 的可调用模型，或开放权重可本地运行\n- 新模型：HuggingFace 新上传且已有热度、OpenRouter 新上架\n\n情报来自 12 个源：HuggingFace、OpenRouter、Anthropic、OpenAI、Google AI、\nMistral、Simon Willison、Hacker News、Reddit、HuggingFace Blog、GitHub Search、\n以及 Google News 的 6 组中英双语定向查询。\n\nTauri 2 + React 桌面应用，托盘常驻、开机自启、新情报桌面通知与任务栏角标。\n数据全部在本地缓存，不上传任何内容。",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "neyham.AIUsageDashboard",
     "name": "AI Usage Dashboard",
     "publisher": "neyham",
     "description": "AI Usage Dashboard is a local-first Windows desktop dashboard and screensaver\nfor viewing Claude Code, Codex, Grok Build, Cursor, and Antigravity usage\nwindows alongside a DeepSeek API balance. Display Settings provide a\nwrite-only DeepSeek API key field, optional Cursor and Antigravity panels\nthat stay off by default, and an optional Low Power Mode that disables\nanimation and reduces renderer update work. Credentials and provider\nrequests stay in the native Rust backend; the renderer receives sanitized\nusage summaries only. The project has no developer-operated server,\nanalytics, or telemetry.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "hadufer.AIUsageMonitor",
+    "name": "AI Usage Monitor",
+    "publisher": "Hassan Dufer",
+    "description": "The taskbar widget is drawn as an instrument panel: each usage window is a\ntape whose fill is what was used and whose marker is where the clock says you\nshould be, coloured by consumption pace rather than raw percentage. A click\nopens a panel with every limit, including the per-model weekly one, its exact\nreset time and a warning when the limit would arrive before the reset at the\ncurrent rate. Codex and Antigravity usage can be shown alongside Claude Code.\nThe app keeps itself current from its GitHub releases. Formerly published as hadufer.ClaudeCodeUsageMonitor.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -44247,6 +44366,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Alirul.Aideo",
+    "name": "Aideo",
+    "publisher": "Alirul",
+    "description": "Aideo Music Player is a modern, lightweight Windows desktop audio player designed for music lovers and audiophiles who want studio-quality sound, bit-perfect WASAPI Exclusive playback, word-by-word karaoke lyrics, and an adaptive glassmorphism interface on Windows 10 and Windows 11. Whether you are playing local lossless files (FLAC, WAV, MP3, AAC, ALAC) on your PC or streaming from Webstream, Aideo gives you complete control over your music library.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "WritingMate.AIDictation",
     "name": "AIDictation",
     "publisher": "WritingMate",
@@ -44320,13 +44446,6 @@
     "id": "Squirrels.AirParrot3",
     "name": "AirParrot 3",
     "publisher": "Squirrels LLC",
-    "description": "",
-    "icon": "/icons/intunify-default.png"
-  },
-  {
-    "id": "SpriteOvO.AirPodsDesktop",
-    "name": "AirPodsDesktop",
-    "publisher": "AirPodsDesktop",
     "description": "",
     "icon": "/icons/intunify-default.png"
   },
@@ -44510,6 +44629,13 @@
     "name": "Alethon 视频去水印 物体移除",
     "publisher": "plum-221",
     "description": "Alethon 是一款本地运行的 AI 视频去水印工具。它能识别并移除画面里的水印、字幕、\n台标 logo 以及路人杂物，然后用 AI 把这块区域重新画出来，而不是简单打码或高斯模糊。\n处理全程在本机完成，画面不上传任何服务器。\n\n与普通去水印工具的区别：不靠模糊涂抹，模型会把被遮挡的画面补出来，接得上周围纹理；\n挑选不用手涂，鼠标停在目标上就高亮，点一下选中；按镜头分段，切镜后水印换位置也各管各的，\n哪段不满意只重跑哪段；图片同样适用。\n\n多种消除引擎：标准照片修复（随安装包附带，装完即用）、动漫画面修复、稳定视频修复\n（跨帧一致、不闪烁），以及可选的高清补画增强。\n\n诚实声明：重画出来的像素是 AI 算出来的，不是原片里真实存在的内容。请在合法、\n且拥有相应权利的素材上使用，勿用于去除他人享有版权的水印或规避内容保护。",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Alexbed.ALMP",
+    "name": "Alexbed Light Media Player",
+    "publisher": "Alexander Bediako",
+    "description": "ALMP (Alexbed Light Media Player) is a lightweight, portable media player for people who just want to press play.\nIt handles very large playlists, plays music (FLAC and hi-res) and video, has a high-contrast theme and large\ninterface sizes, works fully offline and has no ads, accounts or tracking.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -45168,6 +45294,13 @@
     "name": "Amader Bangla Keyboard",
     "publisher": "WindowsBanglaKeyboard",
     "description": "Amader Bangla Keyboard is a Windows input method (TSF Text Input Processor)\nfor typing Bangla phonetically: type romanized Bangla (e.g. \"amar\" -> আমার)\nin any application. It includes live composition, a Bangla/English toggle\n(Ctrl+Shift+B), a built-in typing guide, and word suggestions backed by a\n~65,000-word dictionary that learns your choices. x64, x86, and ARM64.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "FandsSoftware.Amanu",
+    "name": "Amanu",
+    "publisher": "Fands Software LLC",
+    "description": "Amanu records online meetings without a meeting bot, captures microphone and call audio separately, and keeps audio, transcripts, speaker names, summaries, and metadata in ordinary folders on your computer.\nIt supports automatic and manual recording, local or cloud transcription, a separate local streaming transcript, and summaries through Claude Code, Codex, APIs, or Ollama.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -46011,6 +46144,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "TechyGeeksHome.AppGeek",
+    "name": "AppGeek",
+    "publisher": "TechyGeeksHome",
+    "description": "AppGeek reads the installed-programs registry and the Store package list, matches them against winget and shows what is out of date, then updates what you choose in one run. It also carries a browsable catalogue of common Windows software so setting up a new machine is a case of ticking a list. It never moves an application you already have: it reads how each one is actually installed and pins winget to that scope, and it refuses a match it is not certain about rather than installing the wrong package over a working app.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Microsoft.AppInstallerFileBuilder",
     "name": "AppInstaller File Builder",
     "publisher": "Microsoft",
@@ -46837,6 +46977,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Cyberneura.Astragal",
+    "name": "Astragal",
+    "publisher": "Cyberneura",
+    "description": "A lightweight terminal app built with Tauri and xterm.js. It has a tabbed main\nwindow, a small popover terminal that opens from the notification area icon,\nglobal hotkeys to show and hide both, and a YAML config file.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "KristianNagel.AstroDimmer",
     "name": "Astro Dimmer",
     "publisher": "Kristian Nagel",
@@ -47474,6 +47621,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "olamide226.avar",
+    "name": "avar",
+    "publisher": "olamide226",
+    "description": "avar runs the directory you are standing in inside Linux, with nothing to\nconfigure: `avr` opens a Linux shell there, and `avr <command>` runs one\ncommand. On Windows each environment is a WSL 2 distribution avar creates\nand manages; the same commands work on macOS through Lima.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "AdrienCros.Avash",
     "name": "Avash",
     "publisher": "Adrien Cros",
@@ -47686,7 +47840,7 @@
   {
     "id": "Axialis.IconVectors",
     "name": "Axialis IconVectors",
-    "publisher": "Axialis Software Corp.",
+    "publisher": "Axialis Software",
     "description": "Axialis IconVectors is a lightweight and fast SVG icon editor built specifically for developers, offering precise control and quick editing of vector icons. It easily integrates into existing development workflows with real-time code previews (SVG, ReactTS, VueTS, XAML, C++), compatibility with Visual Studio, VS Code, and Adobe Illustrator. Its developer-centric features eliminate unnecessary complexity, making vector icon creation efficient and straightforward.\n\nQuick Facts\n- Lightweight Application: Very fast and responsive, it perfectly integrates into your development process to increase your productivity.\n- Easy SVG Vector Icon Editing: Create and edit SVG icons swiftly.\n- Developer-Oriented Design: Essential vector tools tailored specifically to developers.\n- Live Code Viewer: Real-time source code previews in SVG, XAML, ReactTS, VueTS, and C++.\n- Advanced Icon Tools: Add overlays, shadows, cutouts, and generate UI state color variants.\n- Make Dark-Theme Icons: Colorize icons for dark theme in a click.\n- Layer Management: Organize artwork through grouping, renaming, and visibility controls.\n- Path Editing: Accurately manipulate anchor points, Bezier curves, and path conversions.\n- Geometric Shapes: Create rectangles, ellipses, and polylines, convertible into editable paths.\n- Boolean Operations: Perform vector logic operations such as union, subtract, intersect.\n- Dark and Light UI Themes: Seamlessly integrates with your preferred OS theme.\n- User-Friendly Interface: Features adjustable zoom, grids, snap-to-grid, canvas center.\n- Multiple Instances Support: Open multiple windows simultaneously to streamline workflow.\n- Shell Extension: Display SVG icons in thumbnails and previews (Windows version).\n\nDuring a 30-day trial period, you'll have unrestricted access to fully explore the software's features.",
     "icon": "/icons/intunify-default.png"
   },
@@ -47856,6 +48010,13 @@
     "name": "AzPin",
     "publisher": "KimDim",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "MilanMilanovic.AzTree",
+    "name": "aztree",
+    "publisher": "Milan Milanović",
+    "description": "aztree reads your Azure costs through Cost Management and draws them as a treemap, with what grew, what to fix, Advisor tips and this month's forecast. It needs the Azure CLI (az login) or a token in AZURE_ACCESS_TOKEN.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -48559,6 +48720,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "BatchDocProcessor.BatchDocProcessor",
+    "name": "BatchDocProcessor",
+    "publisher": "BatchDocProcessor",
+    "description": "BatchDocProcessor is a Windows desktop application for batch editing Microsoft Word documents. It makes the same changes to every document in a folder in one run: new headers and footers from a template, a replaced logo, find and replace, a metadata clean-up, links repointed after a server move, styles from your template, .doc to .docx, and a PDF or PDF/A for each document.\nIt edits copies by default, restores any document it can't change safely, and reports what happened to each file. Documents are processed on your PC.\nCommercial software. Free trial: 7 days or 50 documents, whichever comes first, with every feature; it needs an internet connection for each run. A license is needed after the trial.\nIncludes bdp-cli.exe for scheduled tasks.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "BatchyAndFriends.Batchy",
     "name": "Batchy",
     "publisher": "Batchy and Friends",
@@ -48787,6 +48955,13 @@
     "name": "Beam Notes",
     "publisher": "Beam",
     "description": "This intelligent desktop app detects when an online meeting is happening and asks you if you'd like to record it with Beam Notes, our cutting-edge AI that automatically generates detailed assessments customised for your teams.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "KalkmanCode.Beamer",
+    "name": "Beamer",
+    "publisher": "Kalkman Code",
+    "description": "Beamer lets one keyboard and pointing device drive Macs, Windows PCs and Linux machines over the local network. Push the pointer off a shared edge and it carries on onto the next machine, or double-tap the trigger key to switch; the clipboard follows. Traffic stays on the LAN, encrypted and authenticated with a key derived from a shared token, and pairing is a six-digit code. Each machine runs Beamer.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -49192,7 +49367,7 @@
     "id": "HNN.Bisnor",
     "name": "Bisnor",
     "publisher": "HNN",
-    "description": "Bisnor is an experimental Windows desktop client for browsing and streaming movies and TV shows, built with .NET 10, WPF, and Microsoft WebView2.",
+    "description": "Bisnor Cinema Desktop is an experimental open-source movie and TV streaming client for Windows,\nbuilt with .NET 10 and Microsoft WebView2. It supports internal playback, external media players,\ndownloads, account sync, and a Persian-focused interface.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -49490,6 +49665,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Hyeon.Bloom",
+    "name": "Bloom",
+    "publisher": "Hyeon",
+    "description": "Bloom is a light native launcher for Windows. Press Win, type a line, and it opens apps, does sums and unit conversions, finds files, sets reminders and asks the AI you already use through your own Claude Code or Codex login.\nIt also has Bloom Lens for asking about, translating or copying part of the screen, notes, timers, a calculator and clipboard history beside the launcher, and Space Cleaner for seeing where your disk space went.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Miorin.BloomingBlockery",
     "name": "blooming-blockery",
     "publisher": "LitiaEeloo",
@@ -49577,7 +49759,7 @@
     "id": "BlueStack.BlueStacks",
     "name": "BlueStacks",
     "publisher": "BlueStack Systems, Inc.",
-    "description": "โปรแกรมจำลอง Android และแพลตฟอร์มเกมบนคลาวด์ที่เร็วที่สุดและเบาที่สุดในโลก เล่นเกมมือถือบน Windows และ Mac เหมาะสำหรับเกมแนว RPG กลยุทธ์ และแอคชั่น",
+    "description": "Obtenez les performances de jeu les plus rapides et fluides avec BlueStacks - l'émulateur Android GRATUIT, le plus populaire et le plus sécurisé au monde pour Windows et Mac. Approuvé par plus de 500 millions de joueurs.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -49648,6 +49830,13 @@
     "name": "Boinc Tasks",
     "publisher": "eFMer",
     "description": "https://efmer.com/boinctasks/",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "dagsommer.boks",
+    "name": "Boks",
+    "publisher": "Dag Sommer",
+    "description": "Boks runs coding agents and other untrusted developer tooling inside isolated microVMs on your own machine. It is a local-first, open-source alternative to Docker Sandboxes — no account, no cloud service, no telemetry.\nEach sandbox is a real virtual machine with its own kernel, not a container sharing yours, and every network flow out of it is judged against a policy you set before it is dialled. Your workspace is shared into the guest at its exact host path; nothing else is.\nOn Windows the microVM runs on the Windows Hypervisor Platform. This is not WSL2 and needs no elevated terminal. Boks is experimental: read the project's verification record for what has been measured rather than what the feature list implies.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -50071,6 +50260,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "PriyanshuGeTRekT.BrightnessTray",
+    "name": "Brightness Tray",
+    "publisher": "Priyanshu Yadav",
+    "description": "Brightness Tray puts a sun icon in the system tray that opens one brightness slider per display.\nExternal monitors are controlled over DDC/CI, laptop screens over WMI, and displays that support neither (TVs, DisplayLink docks) get a software-dimming overlay.\nOptional global keyboard shortcuts change every display at once, and the popup stays out of exclusive full-screen games.\nIt is a single small executable written in Rust that uses no CPU while idle.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "BrightPilot.BrightPilot",
     "name": "BrightPilot",
     "publisher": "BrightPilot",
@@ -50407,6 +50603,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "UdiBurg.BurgBackup",
+    "name": "Burg Backup",
+    "publisher": "Udi Burg",
+    "description": "Burg Backup is a Windows desktop backup and restore application powered by restic. It provides encrypted, versioned backups with scheduling, restore, NAS/SMB and SFTP support, multiple backup jobs, logging, notifications, and Google and Microsoft OAuth email alerts.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Burnaware.BurnAwareFree",
     "name": "BurnAware Free",
     "publisher": "BurnAware",
@@ -50417,7 +50620,7 @@
     "id": "Burnaware.BurnAwarePremium",
     "name": "BurnAware Premium",
     "publisher": "BurnAware",
-    "description": "BurnAware is a full-fledged, easy-to-use burning software which allows users to write all types of files such as digital photos, archives, documents, music and videos to CDs, DVDs and Blu-ray Discs, including BDXL and M-Disc. With BurnAware, you also be able to create boot or multisession discs, high-quality Audio CDs and Video DVDs, make and burn ISO images, copy and backup discs, extract audio tracks, verify and recover data from multisession or unreadable discs.\n\n• Burn Data and Multisession CD, DVD, Blu-ray discs, including M-Disc\n• Burn Audio CDs, Video DVDs, Blu-ray Video discs and MP3 discs\n• Extract files and folders from ISO images, burn Disc Images\n• Copy Data and Audio discs, save discs to ISO and BIN disc images\n• Burn files and folders across multiple discs (disc spanning)\n• Recover data from damaged and unreadable discs, grab audio tracks\n• Write ISO images to multiple recorders simultaneously\n\nFree 7-day trial",
+    "description": "BurnAware is a full-fledged, easy-to-use burning software which allows users to write all types of files such as digital photos, archives, documents, music and videos to CDs, DVDs and Blu-ray Discs, including BDXL and M-Disc. With BurnAware, you also be able to create boot or multisession discs, high-quality Audio CDs and Video DVDs, make and burn ISO images, copy and backup discs, extract audio tracks, verify and recover data from multisession or unreadable discs.\n\n• Burn Data and Multisession CD, DVD, Blu-ray discs, including M-Disc\n• Burn Audio CDs, Video DVDs, Blu-ray Video discs and MP3 discs\n• Extract files and folders from ISO images, burn Disc Images\n• Copy Data and Audio discs, save discs to ISO and BIN disc images\n• Burn files and folders across multiple discs (disc spanning)\n• Recover data from damaged and unreadable discs, grab audio tracks\n• Write ISO images to multiple recorders simultaneously\n\nFree 7-day trial.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -50719,6 +50922,13 @@
     "name": "callai",
     "publisher": "YuniqueUnic",
     "description": "callai is a cozy desktop + CLI alarm that schedules lightweight tasks\nto keep AI rolling usage windows warm during your work hours.\nBuilt with Tauri 2 + animal-island-ui.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "TAPATCH.Callback",
+    "name": "Callback",
+    "publisher": "TAPATCH",
+    "description": "Callback records your screen in the background, keeping only the last few seconds in memory, and listens to your mic and the game. When it hears a reaction (laughing, screaming, cheering, crying or yelling), it saves a clip of that moment: the seconds before it and the seconds after. Press Alt+F9 to save one yourself. Clips keep your mic and the game on separate sound tracks, plus a mix of both. Drop in your clips or any other recordings (OBS files with separate mic tracks included) and Callback finds the best moments and puts them together as a montage you can edit: trim, split, speed, volume, transitions, color, crop, zoom and position, text, word-by-word captions, music, and wide, tall or square video. If you record two screens at once, it shows the one with the game. Everything runs on your PC: recording uses your graphics card's video encoder, the sound recognition runs offline, and nothing is uploaded.\n\nFree for personal use; business or commercial use requires a paid license.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -52556,6 +52766,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "TechyGeeksHome.CleanGeek",
+    "name": "CleanGeek",
+    "publisher": "TechyGeeksHome",
+    "description": "CleanGeek reclaims disk space from the places it actually accumulates: browser and application caches, temporary files, Windows Update leftovers and old installers. It shows what it found and how much each item is worth before anything is deleted. There is deliberately no registry cleaner - that category does more harm than good.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Carifred.ClearDiskInfo",
     "name": "Clear Disk Info",
     "publisher": "Carifred.com",
@@ -53522,6 +53739,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "maxnevans.CommandPaletteLLM",
+    "name": "Command Palette LLM",
+    "publisher": "maxnevans",
+    "description": "Build reusable, local-first LLM commands inside PowerToys Command Palette. Configure OpenAI-compatible providers, create custom command templates, and chain multi-step pipelines.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "mcp-tool-shop.CommandUI",
     "name": "CommandUI",
     "publisher": "mcp-tool-shop",
@@ -54264,10 +54488,24 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Liasoft.covdbg",
+    "name": "covdbg",
+    "publisher": "Liasoft GmbH",
+    "description": "covdbg is a coverage debugger for Windows. It runs any x64 binary that has a PDB, instruments it while it runs, and writes a coverage database that exports to LCOV, GCOV or an HTML report. No build flags, no recompilation, no source changes.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "luapp.Covid-19-cases-overview",
     "name": "Covid-19",
     "publisher": "Paul Le Gall",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "mwo-dk.Coxswain",
+    "name": "Coxswain",
+    "publisher": "Michael W. Olesen",
+    "description": "Coxswain is a two-panel file manager for the desktop, with an F-key bar and a keyboard-first layout. It finds files by name, by the text inside them and by what they are about, previews documents, data, images and code, shows git status and history, opens archives as folders, and finds duplicates. Online-only cloud files are never downloaded unless you open one. A terminal app with the same keys is the package mwo-dk.Coxswain.Terminal.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -54317,6 +54555,13 @@
     "name": "Cppcheck",
     "publisher": "The Cppcheck team",
     "description": "Cppcheck is a static analysis tool for C/C++ code. Unlike C/C++ compilers and many other analysis tools it does not detect syntax errors in the code. Cppcheck primarily detects the types of bugs that the compilers normally do not detect. The goal is to detect only real errors in the code (i.e. have zero false positives).",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "PED.CpuThermometar",
+    "name": "CPU thermometer",
+    "publisher": "Pier Mobayed",
+    "description": "Shows CPU, memory, disk, network, and GPU load, plus hardware temperatures when a sensor is available.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -57127,6 +57372,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "TechyGeeksHome.DiskGeek",
+    "name": "DiskGeek",
+    "publisher": "TechyGeeksHome",
+    "description": "DiskGeek scans any folder or drive and shows what is actually using the space. It finds exact and near-duplicate files, searches and batch-renames, compares snapshots over time so you can see what grew, and can run unattended reports on a schedule.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Eassos.DiskGenius",
     "name": "DiskGenius",
     "publisher": "Eassos Co., Ltd.",
@@ -57313,6 +57565,13 @@
     "name": "diskmaster",
     "publisher": "hclivess",
     "description": "Drive health monitor for Windows, Linux and macOS. Reads SMART natively, turns the raw\nattributes into an explained health score, runs surface scans that name the files sitting\non bad sectors, confirms every unreadable sector with a second read, and keeps history\nwith configurable alerts.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "DiskMend.DiskMend",
+    "name": "DiskMend",
+    "publisher": "Mahir Gündüz",
+    "description": "DiskMend ist ein Datenrettungsprogramm für Windows. Es durchsucht interne und externe Laufwerke, USB-Sticks, Speicherkarten und CDs/DVDs nach gelöschten und verlorenen Dateien – auch Laufwerke, die als RAW angezeigt werden oder formatiert werden sollen.\nEs liest die Dateitabellen von NTFS, FAT/FAT32 und exFAT sowie APFS- und HFS+-Laufwerke (Mac) und stellt Dateien mit Namen und Ordnern wieder her; ist die Dateitabelle beschädigt, findet es Fotos, Videos, Dokumente und Archive anhand ihres Inhalts.\nDas Quelllaufwerk wird nur gelesen, nie beschrieben. Scannen und Vorschau sind kostenlos; zum Speichern gefundener Dateien ist eine Lizenz (unbefristet oder ein Jahr) nötig.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -58205,6 +58464,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "TAPATCH.DownSample",
+    "name": "DownSample",
+    "publisher": "TAPATCH",
+    "description": "DownSample shrinks videos and audio to save disk space — without FFmpeg and without uploading anything. It drives Windows Media Foundation — the OS's own licensed H.264 / AAC — and encodes on your GPU's hardware blocks (NVIDIA, AMD, or Intel iGPU) via Direct3D 11. Drop in files or a whole folder, pick a target height (4K down to 240p or custom), aspect ratio, quality, and audio bitrate, then shrink the entire queue in parallel across every CPU and GPU you have. Preview your settings on a single file first, keep or replace originals, and add a name suffix. No bundled codec, no network, no telemetry — your media never leaves the machine.\n\nFree for personal use; business or commercial use requires a paid license.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "NirSoft.DownTester",
     "name": "DownTester",
     "publisher": "NirSoft",
@@ -58450,6 +58716,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "myYangyunfan.DSHDesktop",
+    "name": "DSH Desktop",
+    "publisher": "deepseek",
+    "description": "DSH Desktop 把 DeepSeek Harness (dsh) CLI、完整 Node.js 运行时与全部官方插件打包为开箱即用的桌面客户端。双击即可在原生窗口中启动 dsh web，无需安装 Node.js；关闭窗口后服务在系统托盘中继续运行。提供会话管理、桌面宠物、余额小组件、插件守护与带 sha256 校验的自动更新。\n\n✨ 特性\n开箱即用\n- 零依赖 — 内置独立 Node 运行时与 npm CLI，目标机器无需安装任何环境\n- 完整 dsh — 打包 @deepseek-ai/dsh 及全部官方插件，离线可用\n- 一键启动 — 双击即启 dsh web，优先复用上次端口，就绪后载入原生窗口\n- 双形态 — 便携版（免安装、可放 U 盘）+ 安装版（桌面/开始菜单快捷方式）\n体验增强\n- 深色玻璃无边框窗口 — 自绘标题栏、Win11 圆角，关闭默认隐藏到系统托盘\n- 桌面宠物 — 随行小鲸鱼常驻桌面，陪伴工作（设置 → 插件可一键开关）\n- 侧边会话浮窗 — 随时唤起独立会话窗口，与主会话互不干扰\n- 会话管理 — 归档 / 恢复 / 删除对话，历史不再堆积\n- 余额小部件 — 对话底部实时显示「本轮费用 · 余额」，支持 OpenCode Go 订阅额度，点击直达充值\n- 完成通知 — 任务跑完弹系统通知，一分钟内回到主窗口自动跳到对应会话（Windows 通知无点击回调，聚焦即跳转）\n工程韧性\n- 守护瀑布 — 内核 boot 链逐级自愈：坏插件自动修复、坏配置自动重建、内核崩溃环原地重启，任何不兼容形态都不退出（v0.5.0 Tauri 架构核心特性）\n- 崩溃自愈 — 渲染层假死心跳检测自动重载；内核由 supervisor 探活 + 指数退避拉起\n- 历史兼容 — 自动修补会话事件词汇表，第三方插件写入的事件不破坏会话历史\n- 自动更新 — 右上角 ⋯ 菜单一键检查并安装客户端更新（双源 GitHub/Gitee Releases 自动切换，sha256 校验 fail-closed，离线静默）；升级安装自动装回旧位置，零配置丢失；内核随客户端整体分发（无独立更新链）\n- 快捷方式自愈 — 桌面与开始菜单快捷方式缺失即自动补建",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Liaoyuanxinghuo.DSHManager",
     "name": "DSH Manager",
     "publisher": null,
@@ -58509,7 +58782,7 @@
     "id": "HagelTechnologiesLtd.DUMeter",
     "name": "DU Meter",
     "publisher": "Hagel Technologies Ltd.",
-    "description": "DU Meter is an Internet usage monitor for your computer. It shows real-time graphs and can create reports and alerts based on your downloads and uploads\n\nIf you install DU Meter on your child's or employee's computer, you can configure it to report back to you via email when monthly or weekly network traffic exceeds a certain threshold. DU Meter will let you know if someone is breaking your rules (For example using peer-to-peer software to share films and music). Since DU Meter 5, the software can even prevent any further Internet connectivity once the alert condition has been met, without any user intervention.\n\nDU Meter can create detailed reports of the total network traffic volume on your computer and can alert you if certain limits are surpassed. If you have teenage children or if you own or manage a business, DU Meter can be especially useful for you to you too.",
+    "description": "DU Meter shows what your PC is doing online: how fast you're downloading right now, and how much data each app has used. When your usage suddenly jumps, you can see which app did it.\n\nIf your plan has a data cap, DU Meter warns you before you reach it, and it can cut off the network or shut down the computer when you get there.\n\nYou can also ask Claude or another AI assistant about your usage, like which app is eating your data and how to make it stop. The assistant only sees DU Meter's statistics, never your traffic, and nothing is shared until you turn this on.\n\nThe same small, independent company has made DU Meter since 1997, and people in over 200 countries pay for it. Try it free for 30 days with every feature, and if you keep it, you pay once.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -59500,14 +59773,14 @@
     "icon": "/icons/intunify-default.png"
   },
   {
-    "id": "7S2P.Effie",
+    "id": "7S2P.Effie.CN",
     "name": "Effie",
     "publisher": "7S2P Inc.",
     "description": "Effie is a list making, mind mapping, note taking, focused markup-based writing tool that helps to visualize your ideas with mindmaps and outlines, and turn them into great writing pieces in the simple, discretion-free environment.",
     "icon": "/icons/intunify-default.png"
   },
   {
-    "id": "7S2P.Effie.CN",
+    "id": "7S2P.Effie",
     "name": "Effie",
     "publisher": "7S2P Inc.",
     "description": "Effie is a list making, mind mapping, note taking, focused markup-based writing tool that helps to visualize your ideas with mindmaps and outlines, and turn them into great writing pieces in the simple, discretion-free environment.",
@@ -60805,7 +61078,7 @@
     "id": "Codexo.ExoSnap",
     "name": "ExoSnap",
     "publisher": "Codexo",
-    "description": "ExoSnap is a Windows-native screen / application / region recorder built around a high-performance NVIDIA NVENC pipeline, flexible container/codec profiles, multi-track audio routing, a webcam overlay, and built-in diagnostics. It captures an application window, a monitor, or a screen region at CFR 60 fps, records to MKV, WebM, or MP4, and blocks invalid recordings before start. ExoSnap 0.8 makes diagnostics a first-class feature: a pre-flight readiness gate, live pipeline monitoring (frame drops, A/V drift, disk-fill ETA), VRR-vs-CFR judder correlation, and a post-flight report card. Requires an NVIDIA GPU with supported NVENC. (0.8.1 is a packaging-only fix that ships the previously missing FFmpeg runtime DLLs in the MSI.)",
+    "description": "ExoSnap is a Windows-native screen / application / region recorder built around a high-performance NVIDIA NVENC pipeline, flexible container/codec profiles, multi-track audio routing, a webcam overlay, and built-in diagnostics. It captures an application window, a monitor, or a screen region at CFR 60 fps, records to MKV, WebM, or MP4, and blocks invalid recordings before start. ExoSnap 0.9 adds native HDR10 recording (PQ / BT.2020, 10-bit) with HEVC or AV1, an in-app updater, tray notifications, and a diagnostics-first workflow: a pre-flight readiness gate, live pipeline monitoring (frame drops, A/V drift, disk-fill ETA), VRR-vs-CFR judder correlation, and a post-flight report card. Requires an NVIDIA GPU with supported NVENC.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -61092,7 +61365,7 @@
     "id": "OleBhartvigsen.FanFolder",
     "name": "FanFolder",
     "publisher": "Ole Bhartvigsen",
-    "description": "FanFolder turns any folder into an animated, arc-shaped popup on the Windows\ntaskbar. Click the taskbar icon and the most recently modified items in a\nconfigured folder fan out in a smooth animation. Open items, use the full\nWindows shell context menu (right-click), or drag them into other applications.\n\nWorks with local folders as well as cloud-synced folders such as OneDrive,\nDropbox and Google Drive — always showing the latest files.\n\nKey features:\n- Multiple animation styles: Fan, Glide, Spring, Fade or None.\n- Sort by date modified, date created or name, with optional filename regex filter.\n- Configurable item count, folder path and display options via tray menu or registry.\n- Full Windows shell context menu and drag-and-drop support.\n- Per-user MSI install, no admin rights required.\n- Native x64 and ARM64 builds.\n- Small footprint and low memory usage.",
+    "description": "FanFolder turns any folder into an animated, arc-shaped popup on the Windows\ntaskbar. Click the taskbar icon and the most recently modified items in a\nconfigured folder fan out in a smooth animation. Open items, use the full\nWindows shell context menu (right-click), or drag them into other applications.\n\nWorks with local folders as well as cloud-synced folders such as OneDrive,\nDropbox and Google Drive — always showing the latest files.\n\nKey features:\n- Multiple animation styles: Fan, Glide, Spring, Fade or None.\n- Sort by date modified, date created or name, with optional filename regex filter.\n- Search as you type: filter the fan by name from an index built at startup, across subfolders too.\n- Configurable item count, folder path and display options via tray menu or registry.\n- Full Windows shell context menu and drag-and-drop support.\n- Per-user MSI install, no admin rights required.\n- Native x64 and ARM64 builds.\n- Small footprint and low memory usage.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -63245,6 +63518,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "TAPATCH.FlowDesk",
+    "name": "FlowDesk",
+    "publisher": "TAPATCH",
+    "description": "FlowDesk is a unified task launcher and scheduler. Pin apps, scripts, folders, and URLs, organise them into categories, and schedule anything to run at a time or interval — with optional UAC elevation. Import and export your setup as JSON. Everything in one tight interface, nothing in the system tray you didn't ask for.\n\nFree for personal use; business or commercial use requires a paid license.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Floweb.Floweb",
     "name": "Floweb",
     "publisher": "floweb",
@@ -63333,6 +63613,13 @@
     "name": "FluentTaskScheduler",
     "publisher": "TRGamer-tech",
     "description": "FluentTaskScheduler is a professional-grade, modern alternative to the legacy Windows Task Scheduler.\nBuilt with WinUI 3 and .NET 8, it offers a clean Fluent Design interface for creating, editing, and\nmonitoring scheduled tasks. Features include a live dashboard, task history charts, smart search,\nfolder management, batch operations, ARM64 support, system tray integration, auto-updates via VeloPack,\nand full CLI support.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "NickOtmazgin.FluentVoicePro",
+    "name": "FluentVoice Pro",
+    "publisher": "Nick Otmazgin",
+    "description": "FluentVoice Pro reads selected or copied text aloud from the Windows tray with a hotkey.\nIt offers Microsoft online HD voices, offline HD voices that run on your PC (Piper and Kokoro,\ndownloaded on demand and verified by SHA-256), and the built-in Windows voices, with a privacy\nmode that never sends text online.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -63662,6 +63949,13 @@
     "name": "ForensiT Transwiz",
     "publisher": "ForensiT",
     "description": "Transwiz enables you to move a user's profile and assign it to any user account on any domain in any language. By separating the user account from the user data, Transwiz enables you to move user accounts as well as computers.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "TAPATCH.ForeverCrypt",
+    "name": "ForeverCrypt",
+    "publisher": "TAPATCH",
+    "description": "ForeverCrypt turns any chat box into an encrypted one. You and a friend swap public keys once, then lock each message to each other and paste the short FC1.… code wherever you already talk. Only the private key on each PC can open a message — not the app, not Discord, not someone who merely downloaded ForeverCrypt. Under the hood it uses ML-KEM-768 (NIST FIPS 203, post-quantum) to exchange a one-time secret to the recipient's key, then seals the text with XChaCha20-Poly1305. Your keypair is generated locally, the private half never leaves your machine, and a built-in Walkthrough explains the whole idea in plain language. 100% offline.\n\nFree for personal use; business or commercial use requires a paid license.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -64116,7 +64410,7 @@
     "id": "Wozzardman.Fsize",
     "name": "fsize",
     "publisher": "Wozzardman",
-    "description": "A fast native Windows command-line utility for measuring directory sizes, ranking storage consumers, rendering depth scans as readable trees, and producing JSON output for automation.",
+    "description": "A fast native Windows command-line utility for measuring logical or allocated sizes, ranking storage consumers, rendering tree or flat output, and producing JSON for automation. Elevated local NTFS scans can use high-speed volume metadata.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -64533,6 +64827,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "kimmansur.Gaugely",
+    "name": "Gaugely",
+    "publisher": "kimmansur",
+    "description": "Gaugely shows how much is left of each AI subscription — Claude Code, Codex, Kimi Code, the Z.ai GLM Coding Plan and Google Antigravity — and what you are spending on the APIs of Anthropic, OpenAI, Kimi, OpenRouter and DeepSeek, as tray icons and an optional floating strip of gauges.\nIt runs only on your PC, keeps API keys in the Windows Credential Manager and talks only to the official services. It is a fork of RateTray by nowrap.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "EricCogen.GauntletCI",
     "name": "GauntletCI",
     "publisher": "Eric Cogen",
@@ -64844,7 +65145,7 @@
     "id": "Tomclanc.GestureSignV2",
     "name": "GestureSign V2",
     "publisher": "Tomclanc",
-    "description": "GestureSign V2 is a Windows 11 focused rebuild of the classic open-source GestureSign project. It supports touchpad gestures, touchscreen gestures, mouse gestures, per-app device selection, gesture trails, ignore rules, tray controls, Smart Close, Smart New Tab, and optional Kando radial menu quick actions.",
+    "description": "GestureSign V2 is a Windows 11 focused rebuild of the classic open-source GestureSign project. It supports touchpad gestures, touchscreen gestures, mouse gestures, per-app device selection, gesture trails, ignore rules, tray controls, Smart Close, Smart New Tab, and optional radial menu quick actions.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -66937,7 +67238,7 @@
     "id": "Citadel5-JP.GS-Calc",
     "name": "GS-Calc",
     "publisher": "Citadel5",
-    "description": "GS-Calc is a spreadsheet that can be used for various purposes thanks to its scalability - editing/cleaning CSV, text files with millions of rows, splitting/merging files in the XLSX/XLS, text and other file formats, building complex data models with millions of formulas and around 450 built-in functions. GS-Calc features fast binary lookup's with dynamic internal sorting when processing tens of gigabytes of data or more, 4GB+ workbook files, 32 million rows x 16,384 columns, a unique feature of organizing worksheets in a tree form, pivot tables with 32 million rows and 25 data field functions, up to 64 processor cores during calculations, built-in Monte Carlo Simulations e.g. to easily estimate risk in business, costs, future pensions or simply to reverse-calculate formulas etc., array/\"spilling\" formulas for any functions written by users in C/C++ as plain DLL libraries even to replace all built-in functions. You can work in up to 100 synchronized panes for each open workbook to monitor results in various sheets and their regions. GS-Calc can be installed on any portable storage device and used without performing any registry modifications.",
+    "description": "GS-Calc is a spreadsheet that can be used for various purposes thanks to its scalability - editing/cleaning CSV, text files with millions of rows, splitting/merging files in the XLSX/XLS, text and other file formats, building complex data models with millions of formulas and around 450 built-in functions. GS-Calc features fast binary lookup's with dynamic internal sorting when processing tens of gigabytes of data or more, 4GB+ workbook files, 32 million rows x 16,384 columns, a unique feature of organizing worksheets in a tree form, pivot tables with 32 million rows, up to 64 processor cores during calculations, built-in Monte Carlo Simulations, array/\"spilling\" formulas for any functions written by users in C/C++ as plain DLL libraries even to replace all built-in functions; Python integration with UDF functions. You can work in up to 100 synchronized panes for each open workbook to monitor results in various sheets and their regions. GS-Calc can be installed on any portable storage device and used without performing any registry modifications.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -67865,6 +68166,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "gjnail.Heft",
+    "name": "Heft",
+    "publisher": "Greg Nail",
+    "description": "Heft shows where your disk space went, with a treemap of every file, a folder tree,\ncleanup suggestions, search, a duplicate finder and scan history. It also has a junk\ncleaner, a hardware monitor, startup programs, installed programs with leftover checks\nand updates through winget, and a narrow registry check. It explains what something\nis before you remove it, and runs locally without sending data anywhere.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "SCSoftware.HEICStudio",
     "name": "HEIC Studio",
     "publisher": "SC Software",
@@ -68492,6 +68800,13 @@
     "name": "Hollama",
     "publisher": "Fernando Maclen",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "HollerBell.HollerBell",
+    "name": "Holler Bell",
+    "publisher": "FEO digital agency s.r.o.",
+    "description": "Holler Bell is a free desktop app that runs Claude Code and Codex CLI sessions, shells and SSH connections in one window. Sessions sit under the folder they run in. When an agent finishes and waits for you, its session gets an amber mark and a notification. Free, at home and at work. No account. Not affiliated with Anthropic or OpenAI.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -69923,6 +70238,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "ExplodingCB.Indicative",
+    "name": "Indicative",
+    "publisher": "ExplodingCB",
+    "description": "Indicative brings macOS Spotlight to Windows. Press Win+Space, type, and press Enter to open apps (including Store apps), files and folders, evaluate math, or search the web.\nResults appear in a blurred acrylic panel grouped into Top Hit, Applications, Documents and Folders, and items you open often rank higher over time.\nWritten in Rust and C against raw Win32 with no runtime dependencies. It uses about 0.5 MB of memory while idle and searches in well under a millisecond per keystroke.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "FoxDenSoftware.inFaux",
     "name": "inFaux",
     "publisher": "FoxDen Software",
@@ -70144,6 +70466,13 @@
     "name": "Input Director",
     "publisher": "Imperative Software Pty Ltd",
     "description": "Input Director enables the control of multiple Windows systems using the keyboard/mouse attached to one computer\nSwitch control between systems either by hotkey or by moving the cursor to the screen edge on one computer for it to appear on the next one\nInput Director supports a shared clipboard - copy on one computer, switch control, and paste",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "PayMaster.InputFixer",
+    "name": "Input Fixer",
+    "publisher": "PayMaster Technologies",
+    "description": "You type without looking at the screen and end up with \"Ghbdtn\" instead of \"Привет\". Input Fixer notices words typed in the wrong keyboard layout and retypes them for you, right as you type. Tricky cases take one hotkey.\n\nHow it works:\n- Just keep typing. A word typed in the wrong layout is fixed by itself: right after the space, or mid-word as soon as it is unambiguous.\n- Tricky case? Double Shift retypes the last word or the selection and switches the keyboard layout.\n- Learns from your edits: undone auto-fixes become exceptions, converted words join your personal dictionary.\n- 14 keyboard layouts: English, Russian, Ukrainian, Belarusian, Kazakh, Armenian, Georgian, Greek, Hebrew, Arabic, Persian, Thai and Korean, including mixed text.\n\nAnd also:\n- Change case (UPPER/lower) or transliterate Cyrillic to Latin with a hotkey.\n- Text replacements: your own shortcuts expand as you type.\n- Lives in the system tray, optional launch with Windows, dark and light themes, interface in 13 languages.\n\nPrivacy first: your text is processed on your computer and never leaves it. No accounts, no ads, no analytics. The only network request is the update check against inputfixer.com.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -70535,7 +70864,7 @@
     "id": "InternetData.CLI",
     "name": "InternetData CLI",
     "publisher": "InternetData",
-    "description": "List the IP and network databases your organization is licensed for, see what\nis inside one before you fetch it, and download it in CSV.GZ or MMDB, verified\nagainst its published checksum.\n\nNeeds an API key carrying the db.download scope; internetdata login signs in\nthrough the browser.",
+    "description": "Look up what an IP address is - where it is, the AS and company behind it,\nand whether it is a VPN, a proxy, a Tor exit, a relay, or a hosting, CDN,\ncarrier or satellite network - one address at a time or in bulk, look up an AS\nor a domain, and download the databases.\n\nWorks with no account: Unlimited, the free plan, answers where an address is,\nits AS and company, and whether it is a Tor exit or a relay, with no cap.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -71018,7 +71347,7 @@
     "id": "TP202610017.isw",
     "name": "isw",
     "publisher": "TP202610017",
-    "description": "isw is an energy-aware code analysis and optimization command-line tool. It\nscans a project, detects hotspots, and can optimize code (optionally with an\nLLM agent) to reduce estimated energy and performance cost. Distributed as a\nsingle self-contained binary.",
+    "description": "isw statically ranks the files of a project by EPU, a prioritization indicator built\nfrom code-level signals (loops, nesting, branching, database and HTTP calls, duplicated\nblocks) and each file's share of the code, so developers know where to look first. It\ncan drive a developer-supervised LLM agent to refactor those files, logs every\nsuggestion and its outcome, and measures real duration, CPU and RAM with `isw measure`.\nEPU is not an energy measurement. Distributed as a single self-contained binary.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -72485,6 +72814,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "KDLTECH.TidyDesk",
+    "name": "KDL TidyDesk",
+    "publisher": "KDL TECH",
+    "description": "It sorts the files that pile up on the desktop and in the Downloads folder. It moves them and never deletes anything. Available for Windows, macOS and Linux.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Keboola.KeboolaCLI2",
     "name": "Keboola CLI",
     "publisher": "Keboola",
@@ -72716,6 +73052,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "KeyNub.LicdTool",
+    "name": "KeyNub licd-tool",
+    "publisher": "KeyNub",
+    "description": "licd-tool lists and inspects KeyNub USB license dongles, proves that a dongle is genuine, reads and writes the license records it holds, reads and increments its monotonic counters, and encrypts data that only a dongle can decrypt. One executable with the KeyNub core library built in: no driver and no other library to install. For licence-issuing scripts, support and test benches; --json gives machine-readable output.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "hakjav.KeyPrank",
     "name": "KeyPrank",
     "publisher": "hakJav Studios",
@@ -72944,6 +73287,13 @@
     "name": "Kitfox",
     "publisher": "Western Digital",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "0x4D696E61.Kiwi",
+    "name": "Kiwi",
+    "publisher": "0x4D696E61",
+    "description": "Kiwi is a lightweight key-driven terminal text editor for Windows, written in C++23. It features NAV and EDIT modes, a built-in file explorer, keyboard-driven editing, command-based file operations, persistent settings, and an in-app tutorial.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -75299,6 +75649,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "TAPATCH.LinkMass",
+    "name": "LinkMass",
+    "publisher": "TAPATCH",
+    "description": "LinkMass is the hard link manager Windows never built in. Create links, hunt duplicates, scan folder trees, and break links safely — all from a polished, theme-able GUI. No command line required. Works entirely locally with no network access.\n\nFree for personal use; business or commercial use requires a paid license.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "rgdevment.LinkUnbound",
     "name": "LinkUnbound",
     "publisher": "rgdevment",
@@ -76090,6 +76447,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Sanford.lshn",
+    "name": "lshn",
+    "publisher": "Sanford Lincoln",
+    "description": "lshn shows Hacker News's front page on the left and the selected story on the right, on one screen - its article, pulled out of the page the way a browser's reader mode does, and then its threaded comments - so you can scan the stories and read them without leaving the list. It remembers what you've read and marks new comments, searches HN, and lets you vote and reply.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Sanford.lsmd",
     "name": "lsmd",
     "publisher": "Sanford Lincoln",
@@ -76850,6 +77214,13 @@
     "name": "MarkdownBlaze",
     "publisher": "Gregory Kieffer",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "drzdez.Markdownz",
+    "name": "Markdownz",
+    "publisher": "drzdez",
+    "description": "Markdownz is a lightweight viewer for Markdown and PDF documents.\nIt renders GitHub-flavored Markdown with Mermaid and Graphviz diagrams, KaTeX math and syntax highlighting, shows PDFs with outline and find, keeps documents in tabs with a tree-shaped history, reloads files when they change and prints with pages per sheet, booklets and two-sided options.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -77683,6 +78054,13 @@
     "name": "Meld Studio",
     "publisher": "Meld Studio, Inc.",
     "description": "Start creating beautiful, interactive livestreams in seconds.\n\nNot to be confused with Meld.Meld.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Melodex.Melodex",
+    "name": "Melodex",
+    "publisher": "Melodex contributors",
+    "description": "Melodex is an open-source, local-first music player for local libraries and connected music sources. It includes Flow sequencing, listening journeys, library rediscovery, visual exploration, plugins and optional AI integration.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -79334,7 +79712,7 @@
     "id": "Mibuw.miPDFconvert",
     "name": "miPDFconvert",
     "publisher": "Wolfgang Mitterbucher",
-    "description": "miPDFconvert is a virtual PDF printer for Windows. Install it, print to the\nmiPDFconvert printer from any application, and get a PDF - either handed\nautomatically to a configurable target application or saved through a dialog.\nBased on clawPDF/mfilemon, uses Ghostscript. Installer and binaries are\nAuthenticode-signed.",
+    "description": "miPDFconvert is a virtual PDF printer for Windows. Install it, print to the\nmiPDFconvert printer from any application, and get a PDF - either handed\nautomatically to a configurable target application or saved through a dialog.\nThe conversion uses miPDFlib - no Ghostscript or other external engine is\nneeded. The printer embeds the original fonts. Installer and binaries are\nAuthenticode-signed.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -79412,6 +79790,13 @@
     "name": "MisiteBao",
     "publisher": "米司特包",
     "description": "哈喽，我是米司特包。",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "arnab825.MissionControl",
+    "name": "Mission Control",
+    "publisher": "Arnab Contributors",
+    "description": "Mission Control is an advanced, real-time gaming command deck and hardware monitoring application. It integrates local AI assistance, GPU/CPU telemetry, game launch optimization, neural profiles, and FPS benchmarks into a unified cyberpunk dashboard.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -79797,6 +80182,13 @@
     "name": "Modrex",
     "publisher": "modrex",
     "description": "Modrex is a free, open-source desktop mod manager for PAYDAY 3, PAYDAY 2,\nPAYDAY: The Heist, and Crime Boss: Rockay City. Browse, install, organize,\nupdate, enable, and disable mods from ModWorkshop, then launch each game\nmodded or vanilla directly from the app.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Moductus.Moductus",
+    "name": "Moductus",
+    "publisher": "Gustavo Cremonez",
+    "description": "O Moductus coloca utilitários de sistema a uma tecla de distância. Uma única hotkey líder (Ctrl+Alt+M por padrão) seguida de uma letra abre qualquer módulo, e cada superfície aparece e some sem virar mais uma janela para gerenciar.\nMódulos: Awake, Peek, Ports, Scratch, Palette, Clips, Freeze, Shelf, Mic, Links, Kill e Timer.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -81546,7 +81938,7 @@
     "id": "DanielKreutz.MRCPDFKompressor",
     "name": "MRC PDF Kompressor",
     "publisher": "Daniel Kreutz",
-    "description": "MRC PDF Kompressor converts scanned images into compact PDF files using\nMixed Raster Content (MRC): the page is split into a high-resolution text\nmask (generic JBIG2 by default - pattern-safe, without symbol coding or\ncharacter substitution; optionally CCITT G4, or maximum compression\nwith symbol matching), separate colour\ntext layers for stamps and headings, and a smoothed, downscaled background\n(JPEG 2000 or JPEG). Typical results are 90-95 % smaller than the original\nscan while the text stays crisp. Optional text recognition (OCR, runs\nlocally) adds an invisible text layer so the PDF becomes searchable.\nColoured or slightly tinted paper is detected and cleaned to an even area\nin its own colour, and photos on text pages are kept as separate images\nwhile the surrounding text stays sharp. Grey-shaded form fields are kept\nwith crisp edges, forms with coloured frames stay small text pages, and\nscreenshots on text pages are protected as images. On image pages\n(photos, plans), reliably detected black text is kept in a sharp text\nmask as well.\nIt also converts PDF files (e.g. from copiers) into small, searchable\nPDF/A, keeping existing text, links and bookmarks.\nSupports PDF/A-1b, -2b, -2u, -3b, -3u and PDF/A-4 output (validated with\nveraPDF), multi-page TIFF, batch\nprocessing of folders, custom profiles and a modern GUI with live\npreview. The command line is fully scriptable (exit codes, progress,\nprofiles). Free for private individuals and small businesses (PolyForm\nSmall Business License).",
+    "description": "MRC PDF Kompressor converts scanned images into compact PDF files using\nMixed Raster Content (MRC): the page is split into a high-resolution text\nmask (generic JBIG2 by default - pattern-safe, without symbol coding or\ncharacter substitution; optionally CCITT G4, or maximum compression\nwith symbol matching), separate colour\ntext layers for stamps and headings, and a smoothed, downscaled background\n(JPEG 2000 or JPEG). Typical results are 90-95 % smaller than the original\nscan while the text stays crisp. Optional text recognition (OCR, runs\nlocally) adds an invisible text layer so the PDF becomes searchable.\nColoured or slightly tinted paper is detected and cleaned to an even area\nin its own colour, and photos on text pages are kept as separate images\nwhile the surrounding text stays sharp. Grey-shaded form fields are kept\nwith crisp edges, forms with coloured frames stay small text pages, and\nscreenshots on text pages are protected as images. On image pages\n(photos, plans), reliably detected black text is kept in a sharp text\nmask as well. Scans above 300 DPI are resampled to 300 DPI and get as\nsmall as a 300-DPI scan; for scans below 250 DPI the text mask is\nrefined to about 300 DPI (smooth instead of jagged text).\nIt also converts PDF files (e.g. from copiers) into small, searchable\nPDF/A, keeping existing text, links and bookmarks.\nSupports PDF/A-1b, -2b, -2u, -3b, -3u and PDF/A-4 output (validated with\nveraPDF), multi-page TIFF, batch\nprocessing of folders, custom profiles and a modern GUI with live\npreview. The command line is fully scriptable (exit codes, progress,\nprofiles). Free for private individuals and small businesses (PolyForm\nSmall Business License).",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -81743,6 +82135,13 @@
     "name": "mtn",
     "publisher": "wahibre",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "EvarinthoSec.mtop",
+    "name": "mtop",
+    "publisher": "EvarinthoSec",
+    "description": "A terminal dashboard for CPU, memory, swap, disks, networks, processes, uptime, fans, and best-effort GPU metrics.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -83003,6 +83402,13 @@
     "name": "Netpas Tramper Business",
     "publisher": "Seafuture, Inc.",
     "description": "If you are to look for a way to co-work with your colleagues in your company, Netpas Tramper Business is the perfect solution for you. All the data (estimations, operations, vessel list, contract, address book) is saved in one place to be shared and edited by the users in your organization. Its powerful tools such as Contract Manager, Address Book and Vessel Manager will help your main workflow from Estimation to Operation and Balancing. You can set the different access permission to each menu/folder and each users with Tramper Business Admin function, and see the statistics on your revenue and profit of your operation with various chart options.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "TAPATCH.NetPulse",
+    "name": "NetPulse",
+    "publisher": "TAPATCH",
+    "description": "NetPulse shows exactly which program is using your internet, how much, and where it goes — from Windows' own kernel network events, so the numbers per app are exact. Keep history as long as you like, block any app in one click, check your network for hijacking and open doors, and capture packets with a plain-English explanation of each one. Everything is measured and stored on your PC: no account, no cloud, no telemetry.\n\nFree for personal use; business or commercial use requires a paid license.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -85155,6 +85561,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "RareWares.OggEnc2",
+    "name": "OggEnc2",
+    "publisher": "RareWares",
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "JanDeDobbeleer.OhMyPosh",
     "name": "Oh My Posh",
     "publisher": "Jan De Dobbeleer",
@@ -85834,6 +86247,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "OpenExtract.OpenExtract",
+    "name": "OpenExtract",
+    "publisher": "Charles West",
+    "description": "OpenExtract reads the iPhone and iPad backups that iTunes or the Apple Devices app saves on your computer,\nincluding encrypted backups when you know the password. Browse, search and export text messages and iMessages,\nWhatsApp chats, photos and videos, voicemails, call history, contacts, notes and Safari history, or see it all on one timeline.\nIt also shows your Apple Podcasts subscriptions and listening history, and saves your subscriptions as OPML.\nEverything runs on your computer: nothing is uploaded, no account is needed, and there are no strings attached.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "MelianMiko.OpenFreebuds",
     "name": "OpenFreebuds",
     "publisher": "MelianMiko",
@@ -86081,8 +86501,8 @@
   {
     "id": "AbhisekkumarShandilya.OpenResumeBuilder",
     "name": "OpenResume Builder",
-    "publisher": "AbhisekkumarShandilya",
-    "description": "OpenResume Builder is a free, open-source resume builder. Edit your resume on one side and see a live A4 preview on the other, switch between templates, save and load your resume as JSON, and export straight to PDF. Autosaves your work automatically and checks for updates on launch.",
+    "publisher": "Abhisek571",
+    "description": "OpenResume Builder is a free, open-source desktop resume builder with a live A4 preview, three templates, multiple named resume profiles, snapshots, rich-text editing, light and dark themes, and export to PDF, DOCX, and plain text. Resume data stays on the device and autosaves automatically.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -86233,10 +86653,24 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "099popovB2c.OpenToolbox",
+    "name": "OpenToolbox",
+    "publisher": "099popovB2c",
+    "description": "OpenToolbox provides a simple Windows desktop interface and persistent job queue for FFmpeg, ffprobe, ImageMagick, ExifTool, yt-dlp and Pandoc workflows. The external tools are detected from PATH and are not bundled into the OpenToolbox executable.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Archeb.OpenTrace",
     "name": "OpenTrace",
     "publisher": "Archeb",
     "description": "OpenTrace is a cross-platform GUI wrapper for NextTrace. Bringing you a sense of familiarity.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "bircni.opentrack",
+    "name": "opentrack",
+    "publisher": "bircni",
+    "description": "A tray dashboard for Claude Code, Codex and Cursor: live session and weekly limits with reset\ntimes and pacing, plus token usage and estimated cost, including other machines synced through\nan aitrack data repo.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -86363,6 +86797,13 @@
     "name": "opscan",
     "publisher": "sigoden",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "TAPATCH.OpTask",
+    "name": "OpTask",
+    "publisher": "TAPATCH",
+    "description": "OpTask is a modern Windows task manager and system monitor. A virtualised process list groups apps the way Task Manager does, with slim live meters, one-click end-task, priority control, and a shield on anything that needs admin to kill. Performance graphs cover CPU, every logical core, memory, GPU (any vendor), disk, and network. Insights ranks your real long-term resource hogs by integrated CPU-time, peak memory, and disk I/O — not headline percentages — and a roughly 30-check System Health scan reads uptime, storage, thermals, security (Defender, firewall, UAC, Secure Boot, TPM, BitLocker), drivers, and more. A full-screen Disk Scanner finds what's eating your space, and Idle Tasks auto-closes apps you choose once you step away. Five themes plus a custom editor. Zero network, zero telemetry — everything runs locally.\n\nFree for personal use; business or commercial use requires a paid license.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -87003,6 +87444,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "ALMARFELD.P7SUniversalViewer",
+    "name": "P7S Universal Viewer",
+    "publisher": "ALMARFELD",
+    "description": "A Windows utility for opening CMS/PKCS#7 signed containers, verifying each cryptographic signature, inspecting signer certificates and extracting original content locally. Supports attached and detached signatures. Signature integrity is separate from certificate trust and legal validity; revocation and trusted timestamps are not verified. Microsoft Edge WebView2 Runtime is optional and needed only for PDF preview.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Azuyamat.Pace",
     "name": "pace",
     "publisher": "Azuyamat",
@@ -87336,6 +87784,13 @@
     "name": "Parsify Desktop",
     "publisher": "Antoni Kępiński",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Trustfall.Parterre",
+    "name": "parterre",
+    "publisher": "Trustfall AB",
+    "description": "parterre draws the branches and tags of a git repository as a compact revision graph, in the\nstyle of TortoiseGit's Revision Graph, and lets you rearrange it by hand. From the graph you\ncan browse the log, compare commits, and view file diffs and blame. It uses the git command\nline, which is installed with it.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -87955,6 +88410,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "AutoIDM.pdt",
+    "name": "pdt",
+    "publisher": "AutoIDM",
+    "description": "Drop in your PowerShell or Python scripts, and pdt deploys them as scheduled jobs on AWS, Azure, Google Cloud, or Windows Task Scheduler.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Thorlabs.PDXC",
     "name": "PDXC",
     "publisher": "THORLABS Inc.",
@@ -88536,6 +88998,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "chrisdfennell.Pickets",
+    "name": "Pickets",
+    "publisher": "Christopher Fennell",
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Picocrypt.Picocrypt",
     "name": "Picocrypt",
     "publisher": "Evan Su",
@@ -88659,6 +89128,13 @@
     "name": "PiliPlus",
     "publisher": "bggRGjQaUbCoE",
     "description": "基于 Flutter 构建的第三方哔哩哔哩客户端。\nPiliPlus 是一个出于教育目的开发的个人项目，仅供学习与测试使用。请在下载后 24 小时内删除。所使用的所有 API 均收集自官方网站。本项目不提供任何破解内容。",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "PILL.PILL",
+    "name": "PILL",
+    "publisher": "PILL",
+    "description": "PILL is a lightweight Windows desktop overlay that provides contextual information at a glance, including media, telemetry, focus sessions, and other desktop information. PILL includes PILL Control for configuring widgets, behavior, appearance, and system settings.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -88970,6 +89446,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "playLAN.playLAN",
+    "name": "playLAN",
+    "publisher": "playLAN",
+    "description": "playLAN puts remote computers into one virtual local network, so games that can only\ndiscover each other over a LAN work over the internet.\n\nCreate a room, share the six-character invite code, and everyone in the room gets an\naddress in the same subnet. Game traffic goes peer-to-peer over an n2n L2 overlay and\nnever passes through our server; the server only hands out rooms and presence.\n\nNot a VPN service: it does not route your internet traffic and has no exit nodes. It\ncreates an isolated segment shared only by the people holding the room's code.\n\nRequires administrator rights: it installs a TAP virtual network adapter and adds a\nWindows Firewall rule. The interface is in Russian.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Platten.Playlistforge",
     "name": "Playlist Forge",
     "publisher": "Platten",
@@ -89044,6 +89527,13 @@
     "name": "Plume",
     "publisher": "b7s",
     "description": "Plume uses Windows UI Automation (UIAutomation TextPattern/ValuePattern) to detect what you are typing. When you stop typing, it reads the last word from the focused text field, runs it through Hunspell for spelling corrections, sends the surrounding context to your chosen LLM for next-word suggestions, and shows the results in a floating transparent overlay. Click a chip to copy or insert.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "SafeDep.pmg",
+    "name": "pmg",
+    "publisher": "SafeDep",
+    "description": "Package Manager Guard (PMG) checks open source packages for malware before a package manager installs them. It leverages threat intel, dependency cooldown and opt-in sandbox to protect against known and unknown malicious packages. PMG is free and open source.\nThis package installs pmg for every user of the machine. It puts shims for the package managers first on the machine PATH. A plain npm install then goes through PMG. Uninstall removes all of it.\nOpen a new terminal after the install. Then run \"pmg setup doctor\" to check the setup.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -89310,6 +89800,13 @@
     "name": "Portify",
     "publisher": "Diego Fagundez",
     "description": "Portify replaces the netstat / findstr / taskkill dance with one step. It lists every port in use as one row per port rather than one per socket, shows which process holds each one, and frees a port with a single click or a single command. Before terminating anything it names the other ports the same process is holding, so freeing one port cannot silently take down several.\nIt runs from the system tray with a global show/hide hotkey, and ships a companion command line tool. Both are built on one Rust core, so they can never disagree about what a port is or what killing one means.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Tudiapps.Portlight",
+    "name": "Portlight",
+    "publisher": "Tudiapps",
+    "description": "Desktop companion for the Portlight mobile app. One command hands your\nSSH hosts, keys and known hosts to your phone over your local network,\nend-to-end encrypted, after you compare a 6-digit code on both screens.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -89719,6 +90216,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "FrancescoBianco.PragmaChess",
+    "name": "Pragma Chess",
+    "publisher": "Francesco Bianco",
+    "description": "An open source chess database for studying, training and playing: light, simple, with what really matters.\nKeep your games in databases (PGN, lichess.org and chess.com import, ChessBase files) and study them with Stockfish or any UCI engine. Explain shows on the board why the last move is good or bad. Train against the engine, which plays from an opening book whose weights you tune, with a tutor that stops you on mistakes. Play on lichess.org from the same board. Variations, annotations, Polyglot books, sync between computers. English and Italian.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "PragmAI.PragmAI",
     "name": "PragmAI",
     "publisher": "PragmAI",
@@ -89884,6 +90388,13 @@
     "name": "PrintCerto",
     "publisher": "Hetoandrade",
     "description": "Captura areas de um ou varios monitores, permite anotar imagens e copiar ou salvar as capturas localmente.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "trondage.PrinterStatus",
+    "name": "PrinterStatus",
+    "publisher": "Trond Åge Langtind",
+    "description": "Windows desktop app that monitors network printers via SNMP and shows toner levels, paper trays, errors and status in one dashboard.\nThe user interface is currently available in Norwegian only. So far only tested with HP printers.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -91434,6 +91945,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "devnull03.qrate",
+    "name": "qrate",
+    "publisher": "devnull03",
+    "description": "qrate helps archives, libraries, museums, researchers, and small collection teams describe collections, link records to files, find problems, and export their catalogs. Projects remain portable local files.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "claudiodangelis.qrcp",
     "name": "qrcp",
     "publisher": "Claudio d'Angelis",
@@ -91809,6 +92327,13 @@
     "name": "QuickBMS",
     "publisher": "Luigi Auriemma",
     "description": "QuickBMS uses a minimalistic GUI if the executable is double-clicked (launched normally) or from command-line if launched from the console, by using this second mode or a link to the executable it's possible to activate many useful and advanced options.\n\nFeatures:\n  - open source and multiplatform, tested on Windows (even Win98) and GNU/Linux (x86 and PPC)\n  - works from both command-line and GUI (Windows only, just double-click on quickbms.exe)\n  - reimport and reimport2 modes for reinjecting the modified files back to the archives\n  - support for tons of encryption algorithms, even some proprietary ones\n  - support for tons of compression algorithms (over 700), even some proprietary ones\n  - support for tons of hashing algorithms\n  - support for other types of algorithms (like base64) and/or obfuscations (xor, rot and so on)\n  - support for calling DLLs and raw dumped functions with almost any known calling convention\n  - support for bits operation and switchable little/big endian\n  - simple and dynamic language that allows to make many operations reducing the percentage of archives and formats that can't be supported easily\n  - verbose option (-V) that displays all the needed details during reversing and testing of file formats\n  - HTML output (-H) that automatically applies colors and names to the fields parsed during the usage of the scripts: example for zip.bms on q3infoboom.zip\n  - possibility to use the tool as a blind scanner of compression, encryption and crc/checksum algorithms\n  - support for network sockets, SSL and http/https\n  - support for other alternative input/output interfaces like processes (included debugging and automatic breakpoint restoring), audio, video and Windows messages\n  - support for the visualization and creation of various types of data like x86 assembly, IP addresses, time_t, FILETIME, ClassID and more\n  - support for C-like structures and basic syntax for easy handling of file formats\n  - support for any command-line decompressor/decrypter/anything_else via the EXECUTE method (Comtype and Encryption commands)\n  - read and write operations\n  - quickbms_4gb_files.exe is a native 32bit program with all the variables set as 64bit useful in some situations\n  - planned future development that will cover more advanced features for reverse engineers and power users\n  - customizable CRC engine\n  - tons of scripts supporting hundreds of file formats and thousands of games\n  - experimental games localization (strings editing)\n  - creation of ISO images and ZIP archives as alternative outputs\n  - embedded C compiler to use C functions at runtime\n  - support for embedded Python and Lua scripts\n  - experimental IPC interfaces: named pipes, mailslot, web and dll\n  - support for the WCX packer plugins of Total Commander",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "spizganed.QuickBuds",
+    "name": "QuickBuds",
+    "publisher": "spizganed",
+    "description": "Control OnePlus, OPPO and realme earbuds (and Soundcore earbuds on Android) over Bluetooth with no root. Features noise control, equalizer, hearing profile, gestures, wear detection, find my earbuds, dual connection, low latency, widgets and a tray panel.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -92222,6 +92747,13 @@
     "name": "RAG Assistant for Zotero",
     "publisher": "Alexander Hepburn",
     "description": "RAG Assistant for Zotero is an AI-powered research assistant that lets you\nchat with your Zotero library using natural language. It uses retrieval-\naugmented generation (RAG) to provide cited answers from your research\npapers and documents, and works with local models (Ollama) or cloud APIs\n(OpenAI, Anthropic, Google, Mistral, and others).",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "erict16.RagdollMail",
+    "name": "Ragdoll Mail",
+    "publisher": "Eric Tan",
+    "description": "Ragdoll Mail keeps a full-text index of your IMAP mailbox on your own computer, so search\nanswers at once, in Chinese and English, even when the mail server's own search is slow\nor misses words. It reads, replies, forwards and sends, and its command line lets scripts\nand AI agents search and draft mail. Nothing is sent without a person saying yes.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -94346,6 +94878,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "MoveWeight.ROMarr",
+    "name": "ROMarr",
+    "publisher": "Move Weight",
+    "description": "ROMarr searches the indexers you configure through Prowlarr, hands the best release to qBittorrent, SABnzbd or NZBGet, verifies what arrived against No-Intro and Redump, and files the game into RomM, Gaseous, Retrom or a plain folder tree for LaunchBox, Playnite, RetroArch and ES-DE.\nThe Windows app bundles its own Python backend and WebView2 runtime. It runs ROMarr on this PC (loopback only) or connects to a ROMarr server elsewhere on your network.\nROMarr includes no games or BIOS files.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Romcenter.Romcenter",
     "name": "Romcenter",
     "publisher": "Romcenter",
@@ -94626,6 +95165,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "VladyslavFedoniuk.RSSly",
+    "name": "RSSly",
+    "publisher": "Vladyslav Fedoniuk",
+    "description": "RSSly is a free, native RSS reader for Windows with built-in ad blocking, 100+ curated feeds, an embedded browser and three view modes - all working 100% offline with zero telemetry.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "rstream.rstream",
     "name": "rstream",
     "publisher": "rstream",
@@ -94770,6 +95316,13 @@
     "name": "rudbman",
     "publisher": "Xcomart",
     "description": "rudbman is a desktop database workbench written in Rust and drawn with gpui, the\nGPU-accelerated UI framework behind the Zed editor. It reaches a database through\nthat database's own JDBC driver over an embedded JVM bridge, so any product with a\nJDBC driver is a supported product: drivers come from Maven Central by coordinate or\nfrom disk, the driver class is detected from the JAR, and every connection gets an\nisolated class loader so two vendors' drivers cannot collide.\n\nEach connection is a tab with its own work area — a schema explorer over catalogs,\nschemas, tables, views, sequences, routines and triggers, filtered by name or condition\nand told per connection what to hide; a SQL editor with dialect-aware\nhighlighting, statement splitting, cancellation, execution plans and a searchable\nhistory of the statements it ran, over a virtualized grid that\nscrolls a million rows without loading a million rows; ERD diagrams laid out and\nrouted automatically; a visual query builder that turns dragged tables and columns\ninto SQL; and backup of a schema to a replayable .sql script. Connections can run\nthrough an SSH tunnel, and secrets live in the Windows credential store rather than\non disk.\n\nNo JDK is required — the installer carries a Java runtime built with jlink and\nrudbman uses the one next to its executable. The interface is available in English,\nKorean, Japanese, Simplified Chinese, German, Spanish, French and Russian.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "UnboundAngel.RuForge",
+    "name": "RuForge",
+    "publisher": "UnboundAngel",
+    "description": "RuForge downloads YouTube and YouTube Music video and audio with a bundled copy of yt-dlp, ffmpeg, and ffprobe, saves the files into a local library folder, and plays them back with a built-in video player and music player.\nIt installs per user and does not require administrator rights.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -95564,6 +96117,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "SCSoftware.UtilitySuite",
+    "name": "SC Utility Suite",
+    "publisher": "SC Software",
+    "description": "SC Utility Suite brings HEIC Studio, PDF Knife, Archive Unpacker, Media Trim, Dup Scrub, Screen Lens and USB Flasher together in one app: convert HEIC/WebP/AVIF photos, merge and split PDFs, extract RAR/7z/ZIP archives, trim video and extract audio, find duplicate files, record your screen and write bootable USB drives. Everything runs on your PC. Free to use; one Suite PRO upgrade unlocks PRO in all seven tools.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "randlee.sc-compose",
     "name": "sc-compose",
     "publisher": "Rand Lee",
@@ -95932,6 +96492,13 @@
     "name": "Scribe Desktop Capture",
     "publisher": "Colony Labs, Inc",
     "description": "Scribe automatically generates how-to guides and serves them to your team when they need them most.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "SolimarkLLC.ScribeHold",
+    "name": "ScribeHold",
+    "publisher": "Solimark LLC",
+    "description": "ScribeHold is a Windows application that copies the message history off an iPhone or iPad and\nmakes it searchable on a Windows PC. It reads iMessage, SMS, MMS and RCS conversations, along\nwith their attachments and contacts, and stores them on the same machine. Nothing is uploaded.\n\nIt exists because Windows has no built-in way to read an iPhone's message history. Windows Phone\nLink mirrors new messages as they arrive; it cannot show conversations from before it was set up.\n\nThe free tier searches the entire history, reads the last 90 days, and exports the last 30.\nScribeHold Complete ($4.99/month or $49/year, renewing at $39/year) removes those limits. The\nLegal Export Pack ($149/year, renewing at $119/year, includes Complete) adds a Bates-numbered\nPDF/A, a separate SHA-256 manifest, an affidavit-of-authenticity cover page, a per-message\nmetadata CSV, and matter binding.\n\nLimitations, stated plainly:\n- Windows only. There is no macOS, iOS, or Linux build.\n- Encrypted iPhone backups are not supported. Turn backup encryption off before the first run.\n- Apple requires the device passcode on the device for every backup on iOS 16.1 and later. That\n  prompt comes from iOS and cannot be skipped.\n- It cannot restore anything to a phone. It reads; it does not write to the device.\n- It cannot send messages, and it does not mirror new messages as they arrive.\n- It does not recover messages iOS has already purged, and it is not a forensic examination.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -96474,6 +97041,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "ChisomoBanzi.Serpentine3D",
+    "name": "Serpentine3D",
+    "publisher": "Chisomo Banzi",
+    "description": "Serpentine3D is an open-source NURBS modeller for things that get built: exact curves and surfaces, drawing sheets a workshop can build from, a command line that speaks Rhino, and an assistant that can drive all of it. It runs on Linux, Windows and macOS, and is free with no account.\nExact geometry comes from NURBS curves, surfaces and solids on the OpenCASCADE kernel, not meshes. Rhino .3dm, STEP, DXF, SVG, OBJ, FBX and STL files go in and out; glTF, USD and 3MF export; E57 point clouds import. The command line speaks Rhino: loft, sweep2, filletedge, booleanunion and more than 200 others, with Rhino's aliases, object snaps, layers and a gumball that pushes faces and rounds edges by hand.\nDrawings come straight from the model: A4 to A0 sheets with live detail views, hidden-line views, dimensions, hatching and title blocks, printed to vector PDF. An assistant that can see: describe a change and it runs the commands, looks at the viewport to check its work and fixes its own mistakes, all undoable. Use Claude, a ChatGPT account, an OpenAI key, or a local, open-weight model.\nScript it in the built-in editor, batch it with serp3d-batch, or let any MCP client drive a live session. Checks before you build include zebra stripes, curvature, draft analysis and printcheck for 3D printing.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "ServantVoice.ServantVoice",
     "name": "Servant Voice",
     "publisher": "Servant Voice, Inc.",
@@ -96702,6 +97276,13 @@
     "name": "SharpKeys",
     "publisher": "RandyRants.com",
     "description": "SharpKeys is a utility that manages a Registry key that allows Windows to remap one key to any other key. Included in the application is a list of common keyboard keys and a Type Key feature to automatically recognize most keyboard keys.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Aqua.Sharply",
+    "name": "Sharply",
+    "publisher": "Aqua",
+    "description": "",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -97706,6 +98287,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "JiaPeng.SlidePace",
+    "name": "SlidePace",
+    "publisher": "SlidePace contributors",
+    "description": "SlidePace 提供倒计时、超时计时、悬浮演讲计时器、PowerPoint 翻页与演讲备注，以及同一局域网内经过身份验证的手机遥控。",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "BobdaProgrammer.slik",
     "name": "slik",
     "publisher": "BobdaProgrammer",
@@ -97815,6 +98403,13 @@
     "name": "Small Device C Compiler",
     "publisher": "SDCC",
     "description": "SDCC is a retargettable, optimizing Standard C (ANSI C89, ISO C99, ISO C11, ISO C23) compiler suite that targets the Intel MCS51 based microprocessors (8031, 8032, 8051, 8052, etc.), Maxim (formerly Dallas) DS80C390 variants, Freescale (formerly Motorola) HC08 based (hc08, s08), Zilog Z80 based MCUs (Z80, Z180, SM83, Rabbit 2000, 2000A, 3000A, TLCS-90, R800), Padauk (pdk14, pdk15), STMicroelectronics STM8, MOS 6502 and WDC 65C02.\nWork is in progress on supporting the Padauk pdk13 target; Microchip PIC16 and PIC18 targets are unmaintained.\nSDCC can be retargeted for other microprocessors.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "smarciva.smarcivaZIP",
+    "name": "smarcivaZIP",
+    "publisher": "smarciva",
+    "description": "smarcivaZIP keeps the simplicity of Lhaplus - double-click an archive to extract it, right-click files to compress them - and brings it up to date.\nIt extracts RAR5, Zstandard, XZ, LZH and dozens of other formats through 7-Zip, creates ZIP (including AES-256), 7z and tar archives, detects and repairs garbled (mojibake) file names in ZIP archives, normalizes macOS file names and drops __MACOSX / .DS_Store, and blocks Zip Slip and Zip Bomb archives.\nThe interface is available in 20 languages. Installs per user; no administrator rights are needed.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -98182,6 +98777,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "VladyslavFedoniuk.Snoq",
+    "name": "Snoq",
+    "publisher": "Vladyslav Fedoniuk",
+    "description": "Snoq is a native Windows notes app with AES-256 encryption. Rich text editing, a multi-tab interface and PDF export - all working 100% offline with zero cloud sync.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "MayDay.SnowApp",
     "name": "Snow App",
     "publisher": "MayDay",
@@ -98438,6 +99040,13 @@
     "name": "sonarctl",
     "publisher": "Adrifer",
     "description": "A CLI and terminal UI for inspecting and changing the physical playback and capture devices assigned to SteelSeries Sonar channels.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Ronnybest.SonarHotkeys",
+    "name": "SonarHotkeys",
+    "publisher": "Danil",
+    "description": "SonarHotkeys — программа в трее для SteelSeries Sonar. У каждого канала Sonar (Game, Chat, Media, Aux и Mic) свои пресеты, и пресет может переключать устройство: колонки или наушники у каналов вывода, микрофон у Mic.\nПресеты, отмеченные избранными в SteelSeries GG, появляются сами. Ctrl+Alt+F11 меняет канал перебора, Ctrl+Alt+F12 листает его пресеты, Ctrl+Alt+1-9 выбирают пресет по номеру, а у любого пресета может быть своё сочетание.\nНужен SteelSeries GG с включённым Sonar. Проект не связан со SteelSeries.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -99379,6 +99988,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "StandardCode.StandardCode",
+    "name": "StandardCode",
+    "publisher": "StandardCode OSS",
+    "description": "StandardCode is an open-source terminal coding agent with a generic multi-protocol\nprovider layer, sandboxed tool execution, and a slash-command driven surface.\nDistributed as a single-file binary (Bun compile, ADR-0047); no installer lifecycle\nscripts, zero privilege escalation on install.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Scopely.StarTrekFleetCommand",
     "name": "Star Trek Fleet Command",
     "publisher": "Xsolla",
@@ -99911,6 +100527,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Amluto.Steps",
+    "name": "Steps by Amluto",
+    "publisher": "Amluto Solutions Ltd",
+    "description": "Steps records clicks and screenshots while you work, then turns them into an editable step-by-step guide you can export as PDF, Word or an interactive walkthrough. Blur, crop and annotate the screenshots, keep guides in shared libraries, and deploy settings with Group Policy or the MSI. Nothing leaves your PC.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "OlimoffDev.StereoKeeper",
     "name": "StereoKeeper",
     "publisher": "Olimoff Dev",
@@ -100198,6 +100821,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "StrictLLM.StrictLLM",
+    "name": "StrictLLM Chat",
+    "publisher": "StrictLLM",
+    "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Stript.Stript",
     "name": "Stript",
     "publisher": "Dr. Ingo Glaser",
@@ -100335,6 +100965,13 @@
     "name": "Subnetlens",
     "publisher": "HELIOSOFT LTD",
     "description": "Subnetlens is a local-first Windows desktop app for LAN discovery, network mapping, and IT troubleshooting. It helps IT admins, small businesses, MSPs, and home-lab users see what is on their network without deploying a cloud service or server stack.\nIt scans and classifies devices, builds an interactive topology map, tracks open ports and service history per device, listens for mDNS and SSDP device activity in real time, and includes built-in tools such as ping, traceroute, DNS lookup, port scan, WHOIS, GeoIP, TLS checks, and HTTP header inspection.\nThe free tier includes single-subnet network scanning, topology mapping, device inventory, and core diagnostic tools. Subnetlens Pro (one-time purchase) adds Radar monitoring, Port Watch (extra ports checked on every scan with per-port states), Prometheus metrics, scheduled scans, risk scoring, HTML reports, IP address management, webhooks, an encrypted credential vault, SNMP topology, an embedded terminal, and multi-network profiles.\nScan data stays on the user's machine unless explicitly exported. The installer is code-signed by HELIOSOFT LTD and contains no adware, bundles, or third-party offers.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Sinspired.SubsFree",
+    "name": "Subs Free",
+    "publisher": "Sinspired",
+    "description": "基于 Subs-Check-Pro 内核的跨平台客户端应用，支持 Android 手机，Windows，Linux和Mac。",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -100555,6 +101192,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Nanosystems.Supremo",
+    "name": "Supremo",
+    "publisher": "Nanosystems S.r.l.",
+    "description": "Supremo is a lightweight software for multi-platform remote support, remote monitoring and management, helpdesk and cybersecurity chosen by over 1.4 million users every day.\nIt requires no router or firewall configuration, so you can start or receive a remote session in seconds.\nConnections are protected end-to-end (UAC compatibility, random passwords regenerated at every start, Two-Factor Authentication, ID Whitelist and anti-brute force system) and Supremo can start for unattended access to computers and servers.\nIt includes secure file transfer, remote printing, integrated chat, online address book with contacts sharing, connection reports, automatic updates and cross-platform sessions with Windows, macOS, Android and iOS devices.\n\nAmong the advanced features for IT teams, MSPs, support teams and SMBs:\n- Advanced RMM: real-time monitoring of system health and performance (CPU, RAM), management of Windows processes, services and events, security alerts, hardware and software inventory, and Patch Management to identify missing updates and reduce vulnerabilities and downtime.\n- Support Queue and service management: centralized ticket management with priority and group assignment, integrated remote connection, KPI and performance dashboards, ticket history and exportable reports.\n- Branding and mass deployment: fully branded clients with custom logo, interface and messages, settings managed from a single control panel, and automatic large-scale deployment across the whole IT infrastructure — no manual installation on each endpoint.\n- Advanced reports and accounting: detailed activity tracking per customer or contract, transparent session reports, data export for invoicing on third-party systems, supporting both pay-per-use and subscription billing models.\n- \"IT Security\" add-on: AI-powered endpoint threat detection and alerting - powered by the LECS technology - based on behavioral analysis of users, systems and networks, managed centrally from the Supremo Console.\n\nSupremo is licensed by simultaneous connections and, for the RMM feature, also by monitored devices — not per technician — with unlimited installations and devices for remote access. A free trial is available.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Microsoft.SurfaceDuoEmulator.Android11",
     "name": "Surface Duo API30 Emulator",
     "publisher": "Microsoft",
@@ -100653,6 +101297,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Sweepr.SweeprCleaner",
+    "name": "SWEEPR Cleaner",
+    "publisher": "Benjamin Cook",
+    "description": "SWEEPR Cleaner is a modern, ultra-lightweight PC cleaner and storage optimizer written in native Rust (6.76 MB installer, <40 MB active RAM). SWEEPR Free: Unlimited Temp & Browser Cache Clean (5 rules on Windows/macOS/Linux, moved to OS Recycle Bin); Pro unlocks Deep GPU/AI/Dev Caches (DirectX 12, Vulkan, NVIDIA DXCache, AMD), SHA-256 Duplicates, Uninstaller, Scheduler & 7-Day Undo Quarantine (configurable 2–10 GB disk budget, 5 GB default, same-volume O(1) move; OS Recycle Bin fallback if file exceeds budget; excludes shredded files, browser DBs, and registry edits). Runs on-demand with optional tray/scheduled cleaning and Zero-Telemetry Offline Mode toggle (on by default; opt-in diagnostics off by default).",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "eTeks.SweetHome3D",
     "name": "Sweet Home 3D",
     "publisher": "eTeks",
@@ -100713,6 +101364,13 @@
     "name": "Swiss CLI Tools",
     "publisher": "Aakash",
     "description": "Helpful CLI tools built in rust.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Nemu-x.SwissKnifeGraph",
+    "name": "SwissKnife for MS Graph",
+    "publisher": "Nemu-x",
+    "description": "SwissKnife is a desktop app and CLI for Microsoft 365 administrators. Every change - through\nMicrosoft Graph, the Exchange Admin API, Exchange or Teams PowerShell, or on-premises Active\nDirectory over LDAP - is previewed first (before and after, per object), confirmed once, then\njournaled and audited. It covers Entra ID users and access, Exchange mailbox permissions and\ntransport rules, Teams policies, incident response (phishing purge, compromised accounts),\nIntune, configuration snapshots with diff, drift alerts and restore, reports across tenants,\nand community action packs from the Action Hub. Secrets live in Windows Credential Manager.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -101034,7 +101692,7 @@
     "id": "SyntroSend.SyntroSend",
     "name": "SyntroSend",
     "publisher": "Rishav Kumar Jha",
-    "description": "SyntroSend allows you to instantly send files, folders, and clipboard text directly between Windows, macOS, Linux, and Android devices with high-speed local P2P transfer and zero-knowledge encrypted SyntroCloud storage.",
+    "description": "SyntroSend allows you to instantly send files, folders, and clipboard text directly between Windows, macOS, Linux, and Android devices over local Wi-Fi or global encrypted P2P (with zero-account 4-digit Device ID pairing), plus Syntro Inbox for 100% E2EE Direct Messages, group channels, multi-device vault sync, and zero-knowledge SyntroCloud storage.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -101143,6 +101801,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "KIR.Szafir.EXE",
+    "name": "Szafir",
+    "publisher": "Krajowa Izba Rozliczeniowa S.A.",
+    "description": "Szafir to pakiet oprogramowania Krajowej Izby Rozliczeniowej (KIR) do podpisu i pieczęci elektronicznej na karcie. Umożliwia składanie dokumentów z wykorzystaniem kwalifikowanego certyfikatu przechowywanego na karcie kryptograficznej, weryfikację podpisów i pieczęci elektronicznych oraz pracę z certyfikatami kwalifikowanymi i niekwalifikowanymi.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "KIR.SzafirHost",
     "name": "Szafir Host",
     "publisher": "Krajowa Izba Rozliczeniowa S.A.",
@@ -101210,6 +101875,13 @@
     "name": "Tabby",
     "publisher": "TabbyML",
     "description": "Tabby is a self-hosted AI coding assistant, offering an open-source and on-premises alternative to GitHub Copilot.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "VladyslavFedoniuk.TabChart",
+    "name": "TabChart",
+    "publisher": "Vladyslav Fedoniuk",
+    "description": "TabChart is a native Windows crypto charting app with real-time WebSocket data, multi-chart layouts and a built-in market screener. Direct exchange connections - no browser, no Electron, just fast trading charts.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -101444,6 +102116,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "TipTeknologiiPraksisAS.TapMap",
+    "name": "TapMap",
+    "publisher": "Tip Teknologi i Praksis AS",
+    "description": "TapMap visualizes network connections on an interactive map. It provides connection details, application information, insights, open ports, local connections, significant connection history, and optional notifications.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "GnuWin32.Tar",
     "name": "Tar",
     "publisher": "GnuWin32",
@@ -101489,7 +102168,7 @@
     "id": "Mun1to.TaskbarGroupsFluent",
     "name": "Taskbar Groups Fluent",
     "publisher": "Munir Torres",
-    "description": "Taskbar Groups Fluent junta varias apps en un solo botón de la barra de tareas. Haz clic, o deja el cursor encima, y sale un panel pequeño con todas las apps del grupo: la barra queda ordenada y todo está a un clic.\n- Un grupo puede enseñar una carpeta, leída de nuevo cada vez que se abre: cualquier carpeta, o un lugar de Windows como el Panel de control, Este equipo, la Papelera o todas tus apps.\n- Un grupo que lleva otros dentro los ancla todos a la barra, uno tras otro, en su orden y con sus separadores.\n- Los grupos dentro de un grupo se abren al lado del panel, como un submenú.\n- Ten un grupo también junto al reloj, con su propio icono en la zona de notificaciones, y abre los grupos al instante con un panel siempre preparado.\n- Separadores en la barra para dejar espacio entre grupos, y dentro del panel para dividirlo en partes.\n- Arrastra y suelta archivos, carpetas y accesos directos en el editor del grupo o en un panel abierto.\n- Encuentra apps de escritorio, de Microsoft Store y web apps del navegador con búsqueda sin tildes y por nombre del ejecutable, y ponle a cualquier app su propio icono.\n- Usa una imagen o un emoji de color como icono del grupo, con editor para recortar y hacer zoom.\n- Apps, carpetas e incluso otros grupos en el mismo grupo.\n- El cristal de verdad de Windows 11, y cuatro formas de panel: cuadrícula, horizontal, vertical o lista.\n- Importa grupos de Taskbar Groups o AppGroup, y exporta los tuyos a un archivo.\n- Sigue el tema, el color de énfasis y el idioma de Windows (inglés, español o ruso).\nSe instala solo para el usuario actual, así que nunca pide permisos de administrador. Lo único que sale a internet es la comprobación de actualizaciones en GitHub Releases al abrir la app; no hay cuenta ni telemetría.\nHecha en WPF y .NET 10 con el aspecto de Windows 11. Parte del código viene de taskbar-groups y de su fork pike-beta, los dos con licencia MIT.",
+    "description": "Taskbar Groups Fluent junta varias apps en un solo botón de la barra de tareas. Haz clic, o deja el cursor encima, y sale un panel pequeño con todas las apps del grupo: la barra queda ordenada y todo está a un clic.\n- Un grupo puede enseñar una carpeta, leída de nuevo cada vez que se abre: cualquier carpeta, o un lugar de Windows como el Panel de control, Este equipo, la Papelera o todas tus apps.\n- Un grupo que lleva otros dentro los ancla todos a la barra, uno tras otro, en su orden y con sus separadores.\n- Los grupos dentro de un grupo se abren al lado del panel, como un submenú.\n- Ten un grupo también junto al reloj, con su propio icono en la zona de notificaciones, y abre los grupos al instante con un panel siempre preparado.\n- Separadores en la barra para dejar espacio entre grupos, y dentro del panel para dividirlo en partes.\n- Arrastra y suelta archivos, carpetas y accesos directos en el editor del grupo o en un panel abierto.\n- Encuentra apps de escritorio, de Microsoft Store y web apps del navegador con búsqueda sin tildes y por nombre del ejecutable, y ponle a cualquier app su propio icono.\n- Usa una imagen o un emoji de color como icono del grupo, con editor para recortar y hacer zoom.\n- Apps, carpetas e incluso otros grupos en el mismo grupo.\n- El cristal de verdad de Windows 11, y cuatro formas de panel: cuadrícula, horizontal, vertical o lista.\n- Importa grupos de Taskbar Groups o AppGroup, y exporta los tuyos a un archivo.\n- Sigue el tema, el color de énfasis y el idioma de Windows (inglés, español, ruso o chino simplificado).\nSe instala solo para el usuario actual, así que nunca pide permisos de administrador. Lo único que sale a internet es la comprobación de actualizaciones en GitHub Releases al abrir la app; no hay cuenta ni telemetría.\nHecha en WPF y .NET 10 con el aspecto de Windows 11. Parte del código viene de taskbar-groups y de su fork pike-beta, los dos con licencia MIT.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -102084,7 +102763,14 @@
     "id": "DonislawDev.TestingFilesGenerator",
     "name": "Testing Files Generator",
     "publisher": "DonislawDev",
-    "description": "Testing Files Generator makes real files to test against - an upload form, a parser, anything that takes a file. Pick a format and a size and you get a file of exactly that size, to the byte, that a real reader opens. Every run also writes a manifest saying what your system should do with each file. It runs entirely on your machine.\n\nThis package is the desktop window. The command line is the package DonislawDev.TestingFilesGenerator.CLI. WinGet adds no Start menu shortcut for it. Open a new terminal and type tfg-gui. The window offers a tfg-out folder in the directory it was started from. Close the window before you upgrade. WinGet cannot replace a running program, so it stops half way, and the package works again once the upgrade runs with the window closed.",
+    "description": "Testing Files Generator makes real files to test against - an upload form, a parser, anything that takes a file. Pick a format and a size and you get a file of exactly that size, to the byte, that a real reader opens. Every run also writes a manifest saying what your system should do with each file. It runs entirely on your machine.\n\nThis package is the desktop window. WinGet installs it with the Windows installer, for every account on the machine, and asks for administrator rights. That puts it in the Start menu and puts both tfg-gui and the command line tfg on PATH, so the package DonislawDev.TestingFilesGenerator.CLI is not needed beside it. Started from the Start menu, the window offers a tfg-out folder in your user profile. With --scope user it needs no administrator rights, but WinGet installs the archive instead, which has no Start menu shortcut. Open a new terminal and type tfg-gui, and the window offers a tfg-out folder in the directory it was started from. An install made before this package had the installer stays without a shortcut when it is upgraded. Uninstall it and install it again to get one. Close the window before you upgrade. Without the installer WinGet cannot replace a running program, so it stops half way, and the package works again once the upgrade runs with the window closed.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "DonislawDev.TestingFilesGenerator.CLI",
+    "name": "Testing Files Generator CLI",
+    "publisher": "DonislawDev",
+    "description": "Testing Files Generator makes real files to test against - an upload form, a parser, anything that takes a file. Pick a format and a size and you get a file of exactly that size, to the byte, that a real reader opens. Every run also writes a manifest saying what your system should do with each file. It runs entirely on your machine.\n\nThis package is the command line, for scripts and pipelines. The desktop window is the package DonislawDev.TestingFilesGenerator. Type tfg help to see the commands. Upgrade it when tfg is not running. WinGet cannot replace tfg while it runs, so it stops half way, and the package works again once the upgrade runs after tfg has finished.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -102421,6 +103107,13 @@
     "name": "ThinkVision Control",
     "publisher": "MrErrorSan",
     "description": "ThinkVision Control is an unofficial app that controls a Lenovo ThinkVision P32p-20 from the computer instead of its buttons, over DDC/CI.\nIt puts the whole on-screen menu in one small window: input switching (HDMI, DisplayPort, USB-C), brightness and contrast, Day and Night presets, colour mode, Over Drive, Dynamic Contrast, aspect ratio, USB charging, menu language and resets.\nIt adds global keyboard shortcuts with an on-screen indicator, a tray menu, automatic Day/Night at set times or at sunrise and sunset, a \"Switch to this PC\" action for monitors shared between two computers, a command line (--preset, --input, --step, --get) and thinkvision:// links.\nNot affiliated with Lenovo. Lenovo and ThinkVision are trademarks of Lenovo.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "ThinkWatchProject.ThinkWatchLite",
+    "name": "ThinkWatch Lite",
+    "publisher": "ThinkWatchProject",
+    "description": "ThinkWatch Lite 在通知区域运行一个本地 AI API 网关。Claude Code、Codex 以及其他使用 Anthropic、OpenAI、Gemini API 的客户端把请求发给它，Lite 显示每个请求的费用、由哪个上游处理及其原因，以及随请求发送的内容。\n它可以把支持的客户端接入网关并在之后还原，在多个上游之间路由，并对发出的请求做脱敏。",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -102911,6 +103604,13 @@
     "name": "Tinymist",
     "publisher": "Myriad-Dreamin",
     "description": "Tinymist [ˈtaɪni mɪst] is an integrated language service for Typst [taɪpst]. You can also call it \"微霭\" [wēi ǎi] in Chinese.\nIt contains:\n- an analyzing library for Typst, see tinymist-query.\n- a CLI for Typst, see tinymist.\n  - which provides a language server for Typst, see Language Features.\n  - which provides a preview server for Typst, see Preview Feature.\n- a VSCode extension for Typst, see Tinymist VSCode Extension.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "FaizanAshiq.Tinysnap",
+    "name": "Tinysnap",
+    "publisher": "Faizan Ashiq",
+    "description": "A tray screenshot app. Press a hotkey, drag a box, and the capture opens in an editor to annotate, redact, frame and share it. Copy Text and Scan QR Code read captures on the device. No account, no server, no network, no upload.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -103488,6 +104188,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "tstone-1.tpdf",
+    "name": "tpdf",
+    "publisher": "Timo Stein",
+    "description": "View, annotate, fill, sign and redact PDF documents. Documents are parsed in sandboxed worker processes, and every command is reachable from the command palette. Includes a command-line tool.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "PaRr0tBoY.Trace",
     "name": "Trace",
     "publisher": "PaRr0tBoY",
@@ -103572,6 +104279,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "FernandoErazo.TrafficBar",
+    "name": "TrafficBar",
+    "publisher": "Fernando Erazo",
+    "description": "TrafficBar is a free, open-source floating bar for Windows. It shows how pages load, which trackers contact you and which\nprograms use your network, and lets you cut connections, block programs with Windows Firewall rules and keep a monthly\ndata quota. Everything runs locally: no telemetry, no accounts, no automatic updates.\nThe per-program traffic monitor needs Npcap (https://npcap.com) and administrator rights; the interactive installer offers\nto download it, a silent install does not.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "zhongyang219.TrafficMonitor.Full",
     "name": "TrafficMonitor",
     "publisher": "zhongyang219",
@@ -103590,6 +104304,13 @@
     "name": "Traintastic",
     "publisher": "Reinder Feenstra",
     "description": "Open-source model railroad control and automation software. Control locomotives, functions, switches, signals. Monitor feedback sensors and train identification sensor (RailCom/LiSSY). Draw a schemetic layout of your model railway and more! Even a built-in scripting engine is available.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "KristjanHS.TranscribeOffline",
+    "name": "Transcribe Offline",
+    "publisher": "Kristjan Sillmann",
+    "description": "Transcribes audio files to .txt beside them, uploading nothing. The models and Python runtime (about 3.5 GB, plus 1.3 GB of CUDA libraries on a capable NVIDIA GPU) are downloaded once by transcribe-offline-setup, each file verified against a pinned SHA-256; after that the app works with the network unplugged.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -104007,9 +104728,9 @@
   },
   {
     "id": "tsudev.SWICO",
-    "name": "tsudev SWICO",
+    "name": "Tsu Swico",
     "publisher": "tsudev",
-    "description": "tsudev SWICO kiểm tra tình trạng kích hoạt bản quyền Windows và Office, thu\nthập cấu hình phần cứng, và rà soát các dấu hiệu kích hoạt bất thường trên máy.\n\nKết quả xuất ra bốn định dạng cùng lúc: HTML để đọc, JSON để tích hợp, XLSX và\nCSV để xử lý tiếp. Quét nhiều máy thì copy các thư mục kết quả về cùng một chỗ,\ncông cụ tự gom thành một trang tổng hợp.\n\nToàn bộ dữ liệu chỉ ghi ra đĩa của chính máy đó. Công cụ không kết nối Internet\nvà không gửi bất kỳ thông tin nào đi.\n\nLưu ý: báo cáo là dữ liệu kỹ thuật để tham khảo, không phải kết luận pháp lý.",
+    "description": "Tsu Swico kiểm tra tình trạng kích hoạt bản quyền Windows và Office, thu\nthập cấu hình phần cứng, và rà soát các dấu hiệu kích hoạt bất thường trên máy.\n\nKết quả xuất ra bốn định dạng cùng lúc: HTML để đọc, JSON để tích hợp, XLSX và\nCSV để xử lý tiếp. Quét nhiều máy thì copy các thư mục kết quả về cùng một chỗ,\ncông cụ tự gom thành một trang tổng hợp.\n\nToàn bộ dữ liệu chỉ ghi ra đĩa của chính máy đó, không gửi đi đâu. Kết nối mạng\nduy nhất là kiểm tra phiên bản mới, tắt được bằng --no-update-check.\n\nLưu ý: báo cáo là dữ liệu kỹ thuật để tham khảo, không phải kết luận pháp lý.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -104342,6 +105063,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "lemueldls.typbase",
+    "name": "Typbase",
+    "publisher": "Typbase",
+    "description": "Local-first knowledge base made for Typst and the Atmosphere. Pages, plugins, and workspace settings are Typst sources and Loro CRDT documents. Sync, collaboration, publishing, and plugins run over the AT Protocol.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "DeskSoft.TypeButler",
     "name": "TypeButler",
     "publisher": "DeskSoft",
@@ -104388,6 +105116,13 @@
     "name": "Typos",
     "publisher": "Crate-CI",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "we-data-ch.TypR",
+    "name": "TypR",
+    "publisher": "we-data-ch",
+    "description": "TypR is a typed superset of R. It compiles to readable, stock R, with static\ntype checking, modules, sum types and interfaces — so that a wrong argument\ntype, an undocumented return or a silent coercion is reported before the code\never runs.\nThe Windows binaries ship with the C runtime linked statically, so they start\non a freshly installed Windows 10 or 11 with no Visual C++ Redistributable.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -105889,10 +106624,24 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "Vibe42.Vibe42",
+    "name": "Vibe42",
+    "publisher": "Vibe42, LLC",
+    "description": "Vibe42 is a zero-config remote terminal and AI remote workspace. Install Vibe42 on your own computer, pair a phone, tablet, browser or another computer, and keep using the terminals, coding agents, files and screen on that computer from anywhere over an end-to-end encrypted connection.\nThe Windows app runs coding agents such as Claude Code and Codex in terminals on your own PC, next to a web preview, files and a remote desktop. It installs for the current user under %LOCALAPPDATA%\\Programs\\Vibe42 and needs no administrator rights. It needs neither WSL nor tmux; its background service brings its own terminal multiplexer, and the v42 command line is on PATH in new terminals.\nDevices pair with a short-lived code. Native apps and the command line connect peer-to-peer when possible; otherwise traffic goes through the nearest Vibe42 relay. Every session is end-to-end encrypted with a Noise handshake, keys are generated on each device and never leave it, and relays forward ciphertext only.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Elwina.VibeArk",
     "name": "VibeArk",
     "publisher": "Elwina Vardal",
     "description": "VibeArk is a terminal-based portable application manager for Windows x64. Download, install, and update popular portable apps with a single keystroke. Features include multi-source downloads, proxy support, GitHub acceleration, Sigstore-signed releases, and bilingual (Chinese/English) UI — optimized for China's network environment.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Natthaphon-SNT.vibeKidbright",
+    "name": "VibeKidbright IDE",
+    "publisher": "NECTEC Inc.",
+    "description": "VibeKidbright IDE is an AI-powered development environment built with Tauri, React, and TypeScript for programming KidBright and ESP32 boards using the ESP-IDF framework. Features include AI-assisted code generation, an integrated serial monitor, and visual block programming.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -108258,7 +109007,7 @@
     "id": "AryaPaw.Voxely",
     "name": "Voxely",
     "publisher": "AryaPaw",
-    "description": "Voxely is a tray-first Windows dictation app. Press a global hotkey, speak, and the transcript is inserted into the window where you started. Audio stays on the device except for the transcription request.",
+    "description": "Voxely is a tray-first Windows dictation app. Press a global hotkey, speak, and stop in the destination window to insert the transcript there. Audio stays on the device except for the transcription request.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -108873,7 +109622,7 @@
   {
     "id": "Waterfox.Waterfox",
     "name": "Waterfox",
-    "publisher": "BrowserWorks Ltd",
+    "publisher": "BrowserWorks",
     "description": "Waterfox is the privacy-focused web browser engineered to give you speed, control, and peace of mind on the internet.",
     "icon": "/icons/intunify-default.png"
   },
@@ -108903,6 +109652,13 @@
     "name": "Wave Subs",
     "publisher": "Jiesi Ma",
     "description": "Can't find subtitles for a video? Wave Subs recognizes the dialogue with whisper.cpp, refines the timing, and translates the result into your language with a local Qwen3 model (or any OpenAI-compatible API). Exports SRT / ASS next to the video, batch-processes a whole season, and includes a subtitle editor with video preview. Everything runs on your own computer: no account, no upload, no internet needed after the one-time model download. Free and open source (MIT).",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "TAPATCH.WaveCheck",
+    "name": "WaveCheck",
+    "publisher": "TAPATCH",
+    "description": "WaveCheck is a forensic audio quality analyzer for Windows. It decodes a file in pure Rust (no FFmpeg), measures it to broadcast spec, and tells you at a glance whether it's a genuine master or an upscaled fake. Spectral-cutoff-vs-Nyquist detection exposes MP3s renamed to FLAC; ITU-R BS.1770-4 / EBU R128 loudness, 4× oversampled true-peak, bit-depth utilisation, stereo correlation, and an STFT spectrogram fill in the full forensic picture. Scan a whole library in parallel, sort and search the results, then triage with rubber-band select and bulk move / delete. Everything runs 100% offline — your audio never leaves the machine, and analysis never modifies a file.\n\nFree for personal use; business or commercial use requires a paid license.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -109704,6 +110460,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "DEEIX-AI.Winc",
+    "name": "Winc",
+    "publisher": "DEEIX",
+    "description": "A lighter, faster, more comfortable desktop editor.\nwinc is built with Rust and its own rendering engine: it starts in 0.1 seconds and uses just 52 MB of memory with 100,000 lines open. Multiple cursors, find and replace, and side-by-side diffs are all there, and every keystroke and scroll responds instantly. Measured results include 119 ms cold start to first frame and a 1 GB file editable and highlighted in 220 ms.\nEditing covers multiple cursors, find and replace, native input methods and smooth scrolling in gigabyte-scale files. Highlighting covers common programming, markup, data and configuration formats, with lightweight go-to-definition and find-usages that need no language server. Whole files can be formatted through external tools such as rustfmt, Prettier, Black, Ruff and gofmt. Preview covers Markdown, images, SVG and spreadsheets, with a switch back to source at any time.\nGit integration provides side-by-side diffs with word-level highlighting, staging by hunk, committing and pushing, a commit graph and line-by-line blame. Projects get a file tree, quick open and .gitignore-aware project search, and a terminal is docked at the bottom of the window. Light and dark themes, complete English and Simplified Chinese interfaces, and signed in-app updates on all three platforms.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "ntwind.WinCam",
     "name": "WinCam",
     "publisher": "NTWind Software",
@@ -109778,6 +110541,13 @@
     "name": "Window Inspector",
     "publisher": "Binary Fortress Software",
     "description": "View the window class, text, properties, and more, simply by moving your mouse cursor over the target window.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "okzea.WindowRescue",
+    "name": "Window Rescue",
+    "publisher": "okzea",
+    "description": "Lost a window off-screen? Press Ctrl+Alt+Home and the active window jumps to the center of the screen under your mouse, shrunk to fit if needed. Click the tray icon and every window stuck off the edge of your screens comes back at once.\nWorks with multiple monitors and mixed display scaling. No network access, no data collected.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -112000,6 +112770,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "XBOX.cli",
+    "name": "XBOX CLI",
+    "publisher": "Microsoft Corporation",
+    "description": "The XBOX CLI brings building, releasing, and operating XBOX games together in one command-line tool, with one sign-in, one set of commands, and consistent output. Use it in your terminal, in scripts and CI pipelines, or with AI agents.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Microsoft.Gaming.XBOXDeveloperCLI",
     "name": "XBOX Developer CLI",
     "publisher": "Microsoft Corporation",
@@ -112483,6 +113260,13 @@
     "icon": "/icons/intunify-default.png"
   },
   {
+    "id": "OnelightCyber.XWinCode",
+    "name": "XWinCode",
+    "publisher": "OnelightCyber",
+    "description": "XWinCode is a free and open-source Swift IDE for Windows. It edits, builds, runs and debugs Swift programs with the official toolchain, previews SwiftUI views live on 35 iPhone and iPad models and on a real iPhone, and builds, signs and installs iPhone apps through xtool in WSL, without a Mac.",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
     "id": "Cyan4973.xxhsum",
     "name": "xxhsum",
     "publisher": "Cyan4973",
@@ -112662,6 +113446,13 @@
     "name": "YARA-X",
     "publisher": "VirusTotal",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "YenebebSchwarze.YARC",
+    "name": "YARC",
+    "publisher": "YARC contributors",
+    "description": "YARC: an open-source replacement for the Arc browser\nYARC is a free, open-source replacement for the Arc browser, which shuts down on 22 December 2026. It works the way Arc did, with a vertical sidebar, Spaces with their own profiles, the command bar, split view, Little Arc and Peek. It imports your Arc spaces, profiles, favorites, pinned tabs, folders, archive and history in one step. It runs on macOS, Windows and Linux (experimental).\nThe Browser Company is shutting Arc down on 22 December 2026. After that date the app stops working and Arc accounts are deactivated. YARC (Yet Another Arc Clone, yarrr!) is meant for people who don't want to switch to Dia or go back to a tab strip. It reproduces Arc's workflow and imports your Arc sidebar, so you can carry on as before.\nYARC is an independent project. It is not affiliated with, endorsed by or connected to The Browser Company. \"Arc\" is their trademark; this project re-implements the interaction design on top of Chromium (via Electron).\nThe sidebar\nEverything sits in one vertical sidebar, with the page taking up the rest of the window. From top to bottom:\n- Window controls and navigation: toggle the sidebar, back, forward and reload. On macOS the traffic lights are here too; on Windows and Linux the native minimize, maximize and close buttons sit at the top-right of the window, above the page, like Arc for Windows.\n- URL pill: shows the current site. Click it, or press Ctrl/⌘+L, to edit the URL. Buttons for installed extensions appear on the right of the pill.\n- Favorites: a grid of icons for the sites you always have open (mail, calendar, chat). A dot shows which ones are loaded.\n- Pinned tabs and folders: tabs that stay until you remove them. Folders can be nested and collapsed.\n- Today: everyday tabs below the divider, newest first. \"Clear\" archives them all at once.\n- Bottom bar: the Library (archive, history, downloads), your Spaces, and + to create a new space.\nHide the sidebar with Ctrl/⌘+S for a full-width page. Move the mouse to the left edge of the window and it slides back over the page until you move away.\nEverything in the sidebar supports drag and drop. You can drag tabs between Favorites, Pinned, folders and Today, drop a folder inside another folder, or drop a tab on a Space icon to move it there. Right-click any item for its options, such as rename, duplicate, open in split view, mute or move to a Space. Middle-click closes a tab, and double-click renames it.\nSpaces, each with its own profile\nA Space is a separate sidebar with its own name, emoji and color. The whole window takes on that color.\n- Every new Space gets its own profile by default. A profile has its own cookies and logins, site storage, cache, history and Chrome extensions. So you can be signed in to your work Google account in the Work space and your personal one in Personal at the same time.\n- Spaces can also share a profile, the same way Arc linked Spaces to profiles. Pick \"Share with …\" when creating a space.\n- Favorites belong to the profile. Every space that uses the profile shows the same favorites.\n- Pinned tabs, folders and Today tabs belong to the space.\nSwitch spaces by swiping two fingers sideways on the sidebar, by clicking the icons at the bottom, or with Ctrl+1–9 (macOS) / Alt+1–9 (Windows) and ⌘⌥←/→ / Ctrl+Alt+←/→.\nPinned tabs that act like Arc's\n- A pinned tab remembers its pinned URL. When you browse away, a / appears in front of its title. Hover over its icon and click the arrow to go back to the pinned URL.\n- Closing a pinned tab (Ctrl/⌘+W) only unloads it to free memory. It stays in the sidebar, and clicking it opens the pinned URL again.\n- Ctrl/⌘+D pins or unpins the current tab.\n- Links to other sites open in Peek. When you click a link in a pinned tab or a favorite that leads to another website, the page opens in a floating card over your tab, so the pinned page stays where it was. Links within the same site still open in the tab itself.\n  - Close Peek with Esc, the × button, or a click outside the card.\n  - Keep the page with the expand button (or Ctrl/⌘+O): it becomes a new Today tab. The split button opens it next to the current tab.\n  - Turn this off in Settings: \"Open other sites from pinned tabs and favorites in Peek\".\nToday tabs archive themselves\nUnpinned tabs you haven't looked at for 12 hours move to the Archive automatically. You can change this to 24 hours, 7 days or 30 days, or turn it off. Tabs that are playing audio, or are part of a split view, are never archived. Closed tabs go to the Archive too. Find them again in the Library, search for them in the command bar, or use Ctrl/⌘+Shift+T.\nCommand bar\nCtrl/⌘+T opens the command bar, which replaces the new-tab page. Type to:\n- switch to an open tab in any space (\"Switch to Tab\" is the top result when the name matches);\n- open a URL, or search with your search engine, with live suggestions;\n- find pages from your history and archive;\n- run commands such as Toggle Sidebar, Copy URL, New Space, Import from Arc or Make YARC the Default Browser;\n- jump to a space by typing its name.\nShift+Enter opens the result in split view. Ctrl/⌘+L opens the command bar with the current URL, ready to edit.\nSplit view\nShow up to four tabs side by side, stacked, or both (for example a grid of four). There are several ways to start one:\n- drag a tab from the sidebar onto the page: drop it near the left, right, top or bottom edge of a page, and it takes that half. Drop it on a page that's already split to add it next to that pane;\n- drag a tab onto the middle of another tab in the sidebar: dropping it on the left or right half puts it on that side. Drop near a tab's top or bottom edge to reorder instead;\n- press Ctrl+Shift+= and pick a tab or URL;\n- Shift-click a tab in the sidebar;\n- choose \"Open Link in Split View\" from a link's context menu.\nA split shows as one row in the sidebar, a half per tab; click a half to focus that pane. Each pane has its own bar with back, forward, its address and a close button that closes just that tab. The split view button next to close (on the focused pane, or when you point near close) moves the pane left or right, adds a split on either side, separates the tab from the split, or turns the split from side by side to stacked.\nDrag the gap between panes to resize them, and double-click it to make them equal again. The focused pane has a colored outline. Ctrl+Shift+- closes the split.\nSeveral windows\n⌘N / Ctrl+N (or File › New Window, and the Dock menu on macOS) opens another window on the space you're in, with the command bar open. Every window shows the same sidebar: a tab you pin in one shows up in the other. Each window keeps its own space, selected tab, split view and sidebar. A tab can be open in two windows at once: the window you're using has the live page, the other shows how it last looked until you click it. YARC reopens all your windows when you start it again.\nLittle Arc\nA small, minimal window for quick lookups. Open one with Ctrl+Alt+N / ⌘⌥N. When YARC is your default browser, links from other apps (Slack, Discord, email) open here too, so your sidebar stays tidy. If you want to keep the page, click Open in your space: it moves into your Today tabs as it is, without reloading. The arrow next to it picks another space. If you don't want to keep it, just close the window.\nThe chip on the left of the address shows which profile the page uses, so which accounts you're signed in with. Click it to open the page with another profile; YARC remembers that choice for the site. The window also remembers the size you give it.\nBuilt-in ad and tracker blocking\nAds and trackers are blocked out of the box, in every profile, using the same kind of filter lists as uBlock Origin and EasyList (via Ghostery's open-source engine). That includes network blocking, cosmetic filtering that hides empty ad slots, and the scriptlets used against YouTube-style ads. The shield in the URL pill shows how many requests were blocked on the current page. Click it to allow ads on that site, for example if the site breaks, and click again to block them again. The lists update daily. You can turn blocking off completely in Settings.\nChrome extensions\nInstall extensions straight from the Chrome Web Store by visiting it and clicking Add to Chrome, or run the Get Extensions command. Extensions are installed per profile, so your work space can have different extensions from your personal one. They're kept up to date automatically, and their buttons appear in the URL pill.\nImporting\n- From Arc: Spaces (with their emoji and colors), profiles, Favorites, pinned tabs, folders, Today tabs, the archive and browsing history. See Moving from Arc.\n- From Zen: spaces (with their colors), pinned tabs, folders, Essentials (as Favorites), Today tabs and browsing history. Each container your spaces use becomes a YARC profile, since both keep cookies apart. Run Import from Zen from the command bar, the File menu or Settings → Import; pick another profile, or a copied Zen folder, with Use a Different Copy…. Quitting Zen first gives the most complete result.\n- From Chrome, Edge or Brave: browsing history and bookmarks. Bookmarks arrive as a pinned folder.\nThe source browser's files are never changed: YARC copies them first and reads the copy.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -112949,6 +113740,13 @@
     "name": "Z-Sharp",
     "publisher": "AstroSam",
     "description": "",
+    "icon": "/icons/intunify-default.png"
+  },
+  {
+    "id": "Microsoft.Z3",
+    "name": "Z3 Theorem Prover",
+    "publisher": "Microsoft Corporation",
+    "description": "Z3 is a high-performance Satisfiability Modulo Theories (SMT) solver from Microsoft Research. It decides the satisfiability of logical formulas over combinations of theories such as arithmetic, bit-vectors, arrays, strings and algebraic datatypes, and is used for program verification, symbolic execution, constraint solving and test generation. This package installs the z3 command-line executable.",
     "icon": "/icons/intunify-default.png"
   },
   {
@@ -113887,13 +114685,6 @@
     "name": "会务智纪",
     "publisher": "Zoneyet",
     "description": "Smart Meeting is a cross-platform AI meeting assistant that provides audio recording, real-time transcription, and AI meeting summary generation.",
-    "icon": "/icons/intunify-default.png"
-  },
-  {
-    "id": "ONFStudios.OreNoFusen",
-    "name": "俺の付箋",
-    "publisher": "ONF Studios",
-    "description": "俺の付箋 (Ore no Fusen) is a desktop sticky note app built with Tauri + Next.js.\nKey features:\n- Instant editing — cursor is ready on first click\n- WYSIWYG rich text (bold, headings, lists, checkboxes)\n- Auto-save with floating windows that stay on top\n- Multi-window: each note is an independent window",
     "icon": "/icons/intunify-default.png"
   },
   {
